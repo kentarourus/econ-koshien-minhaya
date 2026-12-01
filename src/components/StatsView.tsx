@@ -4,13 +4,18 @@ import {
   KeyRound,
   LogOut,
   Play,
+  RefreshCw,
+  Smartphone,
   Trash2,
   Trophy,
   Upload,
   UserX,
+  Wifi,
+  WifiOff,
 } from 'lucide-react';
 import { CATEGORIES } from '../data/categories';
 import { normalizePinInput } from '../engine/auth';
+import { getAppVersion, isIosSafari, isRunningStandalone } from '../engine/pwa';
 import { getQuestionProgress, loadState } from '../engine/storage';
 import type {
   AppPersistedState,
@@ -32,6 +37,11 @@ interface StatsViewProps {
   onLogout: () => void;
   onChangePin: (currentPin: string, newPin: string) => Promise<string | null>;
   onDeleteAccount: (pin: string) => Promise<string | null>;
+  isOnline: boolean;
+  offlineReady: boolean;
+  canInstallPwa: boolean;
+  onInstallPwa: () => void;
+  onForceUpdate: () => void;
 }
 
 export function StatsView({
@@ -46,6 +56,11 @@ export function StatsView({
   onLogout,
   onChangePin,
   onDeleteAccount,
+  isOnline,
+  offlineReady,
+  canInstallPwa,
+  onInstallPwa,
+  onForceUpdate,
 }: StatsViewProps) {
   const fileRef = useRef<HTMLInputElement | null>(null);
   const [notice, setNotice] = useState<string | null>(null);
@@ -484,6 +499,69 @@ export function StatsView({
             </form>
           )}
         </div>
+      </div>
+
+      <div className="card" style={{ padding: 18, display: 'flex', flexDirection: 'column', gap: 12 }}>
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
+          <h3 style={{ margin: 0, fontSize: '1.02rem', fontWeight: 800, display: 'inline-flex', alignItems: 'center', gap: 7 }}>
+            <Smartphone size={17} color="var(--primary)" />
+            PWA・オフライン・アップデート管理
+          </h3>
+          <span className="badge" style={{ background: 'var(--bg-subtle)', color: 'var(--text-muted)' }}>
+            ビルド v{getAppVersion()}
+          </span>
+        </div>
+
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+          <span
+            className="badge"
+            style={{
+              background: isOnline ? 'rgba(16, 185, 129, 0.14)' : 'rgba(245, 158, 11, 0.18)',
+              color: isOnline ? '#34d399' : '#fbbf24',
+            }}
+          >
+            {isOnline ? <Wifi size={13} /> : <WifiOff size={13} />}
+            {isOnline ? 'オンライン接続中' : 'オフライン動作中（全800問利用可能）'}
+          </span>
+          <span
+            className="badge"
+            style={{
+              background: offlineReady ? 'rgba(56, 189, 248, 0.16)' : 'var(--bg-subtle)',
+              color: offlineReady ? 'var(--primary)' : 'var(--text-muted)',
+            }}
+          >
+            {offlineReady ? 'オフラインキャッシュ保存済み' : 'キャッシュ準備中'}
+          </span>
+          {isRunningStandalone() && (
+            <span className="badge" style={{ background: 'rgba(129, 140, 248, 0.18)', color: '#818cf8' }}>
+              PWAアプリモード起動中
+            </span>
+          )}
+        </div>
+
+        <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
+          {canInstallPwa && (
+            <button type="button" className="btn btn-primary" onClick={onInstallPwa}>
+              <Download size={15} />
+              ホーム画面にアプリをインストール
+            </button>
+          )}
+          <button
+            type="button"
+            className="btn"
+            disabled={!isOnline}
+            onClick={onForceUpdate}
+          >
+            <RefreshCw size={15} />
+            キャッシュ削除して最新版へ強制アップデート
+          </button>
+        </div>
+
+        {!isRunningStandalone() && !canInstallPwa && isIosSafari() && (
+          <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+            ※ iPhone / iPad では Safari 下部の「共有」ボタン →「ホーム画面に追加」からオフライン対応アプリとしてインストールできます。
+          </div>
+        )}
       </div>
     </div>
   );

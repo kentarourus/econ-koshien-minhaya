@@ -17,6 +17,11 @@ import {
   logoutAccount,
   registerAccount,
 } from './engine/auth';
+import {
+  BeforeInstallPromptEvent,
+  hardResetCachesAndReload,
+  initPwaForceUpdater,
+} from './engine/pwa';
 import { shuffleArray } from './engine/panelGenerator';
 import { soundEngine } from './engine/sound';
 import {
@@ -85,6 +90,34 @@ export function App() {
   const [lastSoloConfig, setLastSoloConfig] = useState<SoloConfig>(DEFAULT_SOLO_CONFIG);
   const [activeSession, setActiveSession] = useState<ActiveSession | null>(null);
   const [finishedSession, setFinishedSession] = useState<FinishedSession | null>(null);
+
+  // PWA offline & force-update state
+  const [isOnline, setIsOnline] = useState<boolean>(() =>
+    typeof navigator !== 'undefined' ? navigator.onLine : true
+  );
+  const [offlineReady, setOfflineReady] = useState(false);
+  const [updatingBanner, setUpdatingBanner] = useState<string | null>(null);
+  const [installPrompt, setInstallPrompt] = useState<BeforeInstallPromptEvent | null>(null);
+
+  useEffect(() => {
+    return initPwaForceUpdater({
+      onOnlineChange: setIsOnline,
+      onOfflineReady: setOfflineReady,
+      onUpdating: (msg) => setUpdatingBanner(msg),
+      onInstallAvailable: setInstallPrompt,
+    });
+  }, []);
+
+  const handleInstallPwa = useCallback(async () => {
+    if (!installPrompt) return;
+    await installPrompt.prompt();
+    await installPrompt.userChoice;
+    setInstallPrompt(null);
+  }, [installPrompt]);
+
+  const handleForceUpdate = useCallback(() => {
+    void hardResetCachesAndReload((msg) => setUpdatingBanner(msg));
+  }, []);
 
   // Sync theme when logged out
   useEffect(() => {
@@ -365,20 +398,39 @@ export function App() {
     });
   };
 
+  const pwaBanner = (
+    <>
+      {updatingBanner && (
+        <div className="pwa-banner pwa-banner-update" role="status">
+          {updatingBanner}
+        </div>
+      )}
+      {!isOnline && (
+        <div className="pwa-banner pwa-banner-offline" role="status">
+          オフラインモード動作中 — 全800問・早押し・記録保存がそのまま利用できます
+        </div>
+      )}
+    </>
+  );
+
   if (!activeAccount) {
     return (
-      <AuthGate
-        accounts={authStore.accounts}
-        theme={preLoginTheme}
-        onToggleTheme={() => setPreLoginTheme((t) => (t === 'dark' ? 'light' : 'dark'))}
-        onLogin={handleLogin}
-        onRegister={handleRegister}
-      />
+      <>
+        {pwaBanner}
+        <AuthGate
+          accounts={authStore.accounts}
+          theme={preLoginTheme}
+          onToggleTheme={() => setPreLoginTheme((t) => (t === 'dark' ? 'light' : 'dark'))}
+          onLogin={handleLogin}
+          onRegister={handleRegister}
+        />
+      </>
     );
   }
 
   return (
     <div className="app-shell">
+      {pwaBanner}
       <Header
         activeTab={tab}
         onSelectTab={(nextTab) => {
@@ -402,6 +454,9 @@ export function App() {
             theme: persisted.settings.theme === 'dark' ? 'light' : 'dark',
           })
         }
+        canInstallPwa={Boolean(installPrompt)}
+        onInstallPwa={() => void handleInstallPwa()}
+        onForceUpdate={handleForceUpdate}
       />
 
       <main className="main-container">
@@ -472,6 +527,11 @@ export function App() {
             onLogout={handleLogout}
             onChangePin={handleChangePin}
             onDeleteAccount={handleDeleteAccount}
+            isOnline={isOnline}
+            offlineReady={offlineReady}
+            canInstallPwa={Boolean(installPrompt)}
+            onInstallPwa={() => void handleInstallPwa()}
+            onForceUpdate={handleForceUpdate}
           />
         )}
       </main>

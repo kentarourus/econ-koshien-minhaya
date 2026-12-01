@@ -1,9 +1,11 @@
 import {
   BarChart3,
   BookOpen,
+  Download,
   Home,
   LogOut,
   Moon,
+  RefreshCw,
   Sun,
   Volume2,
   VolumeX,
@@ -24,6 +26,9 @@ interface HeaderProps {
   onToggleSound: () => void;
   theme: 'dark' | 'light';
   onToggleTheme: () => void;
+  canInstallPwa: boolean;
+  onInstallPwa: () => void;
+  onForceUpdate: () => void;
 }
 
 export function Header({
@@ -37,6 +42,9 @@ export function Header({
   onToggleSound,
   theme,
   onToggleTheme,
+  canInstallPwa,
+  onInstallPwa,
+  onForceUpdate,
 }: HeaderProps) {
   return (
     <header className="topbar">
@@ -101,6 +109,27 @@ export function Header({
             </span>
             <span className="user-pill-name">{account.name}</span>
           </button>
+          <button
+            type="button"
+            className="icon-btn"
+            onClick={onForceUpdate}
+            title="最新版へ強制アップデート"
+            aria-label="強制アップデート"
+          >
+            <RefreshCw size={15} />
+          </button>
+          {canInstallPwa && (
+            <button
+              type="button"
+              className="icon-btn"
+              onClick={onInstallPwa}
+              title="ホーム画面にアプリとしてインストール"
+              aria-label="アプリをインストール"
+              style={{ borderColor: 'var(--primary)', color: 'var(--primary)' }}
+            >
+              <Download size={16} />
+            </button>
+          )}
           <button
             type="button"
             className="icon-btn"
