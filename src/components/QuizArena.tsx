@@ -20,7 +20,7 @@ import {
 } from '../engine/cpuRival';
 import { generateAllStepPanels } from '../engine/panelGenerator';
 import { soundEngine } from '../engine/sound';
-import {
+import type {
   GameMode,
   MatchParticipant,
   QuestionProgress,
@@ -104,15 +104,22 @@ export function QuizArena({
   );
   const [typingInput, setTypingInput] = useState('');
 
-  // Timer state
+  // Timer state (deadline-driven to avoid interval churn & drift)
   const [timerRemainingMs, setTimerRemainingMs] = useState<number | null>(null);
   const [timerTotalMs, setTimerTotalMs] = useState<number | null>(null);
+  const [timerCycle, setTimerCycle] = useState(0);
 
   // CPU live animation state
   const [activeCpuId, setActiveCpuId] = useState<string | null>(null);
   const [cpuDisplayChars, setCpuDisplayChars] = useState('');
-  const [plannedCpu, setPlannedCpu] = useState<PlannedCpuBuzz | null>(null);
-  const [bannerText, setBannerText] = useState<string>('早押し待機中');
+  const [plannedCpu, setPlannedCpu] = useState<PlannedCpuBuzz | null>(() => {
+    if (mode === 'solo' || !questions[0]) return null;
+    const initParts = createParticipants(mode, settings.cpuLevel, playerName);
+    return planCpuBuzz(questions[0], initParts, new Set(), 0);
+  });
+  const [bannerText, setBannerText] = useState<string>(
+    mode === 'solo' ? '問題文が流れたら早押し！' : '第1問：早押し勝負！'
+  );
 
   // Match summary accumulation
   const [history, setHistory] = useState<RoundHistoryItem[]>([]);
@@ -123,16 +130,53 @@ export function QuizArena({
   const typingRef = useRef<HTMLInputElement | null>(null);
   const lastTickSecondRef = useRef<number>(-1);
   const roundFinalizedRef = useRef(false);
+  const answeringLockedRef = useRef(false);
+  const throughTimerRef = useRef<number | null>(null);
+  const timerDeadlineRef = useRef<number | null>(null);
+  const timerExpiredRef = useRef(false);
+  const handleHumanWrongRef = useRef<(reasonText: string) => void>(() => {});
 
   const currentQuestion = questions[qIndex];
   const human = participants.find((p) => p.isHuman)!;
   const catMeta = currentQuestion ? CATEGORY_MAP[currentQuestion.category] : null;
 
+  const clearThroughTimer = useCallback(() => {
+    if (throughTimerRef.current !== null) {
+      window.clearTimeout(throughTimerRef.current);
+      throughTimerRef.current = null;
+    }
+  }, []);
+
+  const startAnswerTimer = useCallback((durationMs: number | null) => {
+    lastTickSecondRef.current = -1;
+    timerExpiredRef.current = false;
+    if (durationMs === null) {
+      timerDeadlineRef.current = null;
+      setTimerTotalMs(null);
+      setTimerRemainingMs(null);
+    } else {
+      timerDeadlineRef.current = Date.now() + durationMs;
+      setTimerTotalMs(durationMs);
+      setTimerRemainingMs(durationMs);
+    }
+    setTimerCycle((c) => c + 1);
+  }, []);
+
+  const stopAnswerTimer = useCallback(() => {
+    timerDeadlineRef.current = null;
+    timerExpiredRef.current = false;
+    setTimerRemainingMs(null);
+    setTimerTotalMs(null);
+  }, []);
+
   const initRound = useCallback(
     (nextIndex: number, currentParts: MatchParticipant[]) => {
       const q = questions[nextIndex];
       if (!q) return;
+      clearThroughTimer();
+      stopAnswerTimer();
       roundFinalizedRef.current = false;
+      answeringLockedRef.current = false;
       setQIndex(nextIndex);
       setVisibleChars(0);
       setActedIds([]);
@@ -148,8 +192,6 @@ export function QuizArena({
       setEnteredChars([]);
       setFlashTile(null);
       setTypingInput('');
-      setTimerRemainingMs(null);
-      setTimerTotalMs(null);
       setActiveCpuId(null);
       setCpuDisplayChars('');
       setBannerText(
@@ -163,7 +205,7 @@ export function QuizArena({
       setPlannedCpu(planned);
       setPhase('ready');
     },
-    [mode, questions]
+    [clearThroughTimer, mode, questions, stopAnswerTimer]
   );
 
   // Ready -> Streaming transition
@@ -189,11 +231,13 @@ export function QuizArena({
     ) => {
       if (!currentQuestion || roundFinalizedRef.current) return;
       roundFinalizedRef.current = true;
+      answeringLockedRef.current = true;
+      clearThroughTimer();
+      stopAnswerTimer();
 
       setHumanResultThisRound(resultKind);
       setHumanPointsDelta(delta);
       setPhase('round_end');
-      setTimerRemainingMs(null);
 
       let nextBest = bestStreak;
       if (resultKind === 'correct') {
@@ -222,17 +266,26 @@ export function QuizArena({
       }
       setParticipants([...finalParts]);
     },
-    [bestStreak, currentQuestion, currentStreak, mode]
+    [bestStreak, clearThroughTimer, currentQuestion, currentStreak, mode, stopAnswerTimer]
   );
 
   // Streaming question reveal & CPU trigger
   useEffect(() => {
-    if (phase !== 'streaming' || !currentQuestion) return;
+    if (phase !== 'streaming' || !currentQuestion || roundFinalizedRef.current) return;
     const qLen = currentQuestion.question.length;
 
     if (visibleChars >= qLen) {
-      // Wait for timeout / through
-      const throughTimer = window.setTimeout(() => {
+      // In Solo mode, do not auto-skip while the student is reading/thinking.
+      // In CPU competitive modes, give a 5-second window after full reveal before marking through.
+      if (mode === 'solo') {
+        setBannerText('全文表示完了！わかったら早押し（またはスルー）');
+        return;
+      }
+
+      clearThroughTimer();
+      throughTimerRef.current = window.setTimeout(() => {
+        throughTimerRef.current = null;
+        if (roundFinalizedRef.current) return;
         const resKind =
           humanResultThisRound ??
           (correctCountThisRound > 0 ? 'cpu_took' : 'skipped');
@@ -245,12 +298,13 @@ export function QuizArena({
           matchWinnerId,
           enteredChars.join('')
         );
-      }, 3600);
-      return () => window.clearTimeout(throughTimer);
+      }, 5000);
+      return () => clearThroughTimer();
     }
 
     const tickMs = SPEED_MS[settings.textSpeed];
     const t = window.setTimeout(() => {
+      if (roundFinalizedRef.current) return;
       const nextChars = visibleChars + 1;
       setVisibleChars(nextChars);
 
@@ -262,6 +316,7 @@ export function QuizArena({
       ) {
         const cpuActor = participants.find((p) => p.id === plannedCpu.participantId);
         if (cpuActor && !cpuActor.eliminated) {
+          clearThroughTimer();
           soundEngine.playBuzz();
           setActiveCpuId(cpuActor.id);
           setCpuDisplayChars('');
@@ -288,12 +343,21 @@ export function QuizArena({
     humanPointsDelta,
     matchWinnerId,
     enteredChars,
+    clearThroughTimer,
     concludeRound,
   ]);
 
   // CPU answering simulation
   useEffect(() => {
-    if (phase !== 'cpu_answering' || !currentQuestion || !activeCpuId || !plannedCpu) return;
+    if (
+      phase !== 'cpu_answering' ||
+      !currentQuestion ||
+      !activeCpuId ||
+      !plannedCpu ||
+      roundFinalizedRef.current
+    ) {
+      return;
+    }
 
     const target = currentQuestion.panelAnswer;
     const failCut = Math.max(1, Math.min(target.length, Math.ceil(target.length * 0.65)));
@@ -323,6 +387,7 @@ export function QuizArena({
 
     // CPU finishes answering
     const resolveT = window.setTimeout(() => {
+      if (roundFinalizedRef.current) return;
       const cloned = participants.map((p) => ({ ...p }));
       const cpuObj = cloned.find((p) => p.id === activeCpuId)!;
       const nextActed = [...actedIds, activeCpuId];
@@ -339,7 +404,6 @@ export function QuizArena({
         }
         setActiveCpuId(null);
 
-        // If 1v1, match winner decided, or human already failed/eliminated -> end round
         if (
           mode === 'cpu1v1' ||
           outcome.matchWonById ||
@@ -356,7 +420,6 @@ export function QuizArena({
             enteredChars.join('')
           );
         } else {
-          // 4P mode: keep round briefly open for human follow-up (+10pt)
           setBannerText('CPUが1抜け！残り文で押せば+10ptのチャンス！');
           const nextCpu = planCpuBuzz(
             currentQuestion,
@@ -429,7 +492,9 @@ export function QuizArena({
 
   const handleHumanWrong = useCallback(
     (reasonText: string) => {
-      if (!currentQuestion) return;
+      if (!currentQuestion || roundFinalizedRef.current || answeringLockedRef.current) return;
+      answeringLockedRef.current = true;
+      stopAnswerTimer();
       soundEngine.playWrong();
 
       const cloned = participants.map((p) => ({ ...p }));
@@ -483,37 +548,53 @@ export function QuizArena({
       mode,
       onRecordAttempt,
       participants,
+      stopAnswerTimer,
       visibleChars,
       wrongCountThisRound,
     ]
   );
 
-  // Human answer countdown timer
   useEffect(() => {
-    if (phase !== 'human_answering' || timerRemainingMs === null) return;
+    handleHumanWrongRef.current = handleHumanWrong;
+  }, [handleHumanWrong]);
+
+  // Deadline-based countdown timer (stable interval, fires expiration strictly once)
+  useEffect(() => {
+    if (phase !== 'human_answering' || timerDeadlineRef.current === null) return;
     if (flashTile?.kind === 'wrong') return;
 
-    if (timerRemainingMs <= 0) {
-      handleHumanWrong('時間切れ！');
-      return;
-    }
+    const tick = () => {
+      const deadline = timerDeadlineRef.current;
+      if (deadline === null || roundFinalizedRef.current || answeringLockedRef.current) return;
+      const left = Math.max(0, deadline - Date.now());
+      setTimerRemainingMs(left);
 
-    const secLeft = Math.ceil(timerRemainingMs / 1000);
-    if (secLeft <= 2 && secLeft !== lastTickSecondRef.current) {
-      lastTickSecondRef.current = secLeft;
-      soundEngine.playTick(secLeft === 1);
-    }
+      if (left <= 0) {
+        if (!timerExpiredRef.current) {
+          timerExpiredRef.current = true;
+          handleHumanWrongRef.current('時間切れ！');
+        }
+        return;
+      }
 
-    const id = window.setInterval(() => {
-      setTimerRemainingMs((prev) => (prev === null ? null : Math.max(0, prev - 50)));
-    }, 50);
+      const secLeft = Math.ceil(left / 1000);
+      if (secLeft <= 2 && secLeft !== lastTickSecondRef.current) {
+        lastTickSecondRef.current = secLeft;
+        soundEngine.playTick(secLeft === 1);
+      }
+    };
 
+    const id = window.setInterval(tick, 50);
     return () => window.clearInterval(id);
-  }, [phase, timerRemainingMs, flashTile, handleHumanWrong]);
+  }, [phase, timerCycle, flashTile]);
 
   const handleHumanBuzz = useCallback(() => {
-    if (phase !== 'streaming' || !currentQuestion) return;
+    if (roundFinalizedRef.current || phase !== 'streaming' || !currentQuestion) return;
     if (actedIds.includes('human') || human.eliminated) return;
+
+    // Synchronously cancel any pending through-timeout so it can never race with buzz
+    clearThroughTimer();
+    answeringLockedRef.current = false;
 
     soundEngine.playBuzz();
     const buzzIdx = Math.max(1, visibleChars);
@@ -532,25 +613,39 @@ export function QuizArena({
       setCharStep(0);
       setEnteredChars([]);
       setFlashTile(null);
-      const dur = getStepDurationMs(settings.timerPreset, 0);
-      lastTickSecondRef.current = -1;
-      setTimerTotalMs(dur);
-      setTimerRemainingMs(dur);
+      startAnswerTimer(getStepDurationMs(settings.timerPreset, 0));
     } else {
       setTypingInput('');
-      const dur = getTypingDurationMs(settings.timerPreset);
-      lastTickSecondRef.current = -1;
-      setTimerTotalMs(dur);
-      setTimerRemainingMs(dur);
+      startAnswerTimer(getTypingDurationMs(settings.timerPreset));
       window.setTimeout(() => typingRef.current?.focus(), 30);
     }
 
     setPhase('human_answering');
-  }, [actedIds, currentQuestion, human.eliminated, phase, settings.inputMode, settings.timerPreset, visibleChars]);
+  }, [
+    actedIds,
+    clearThroughTimer,
+    currentQuestion,
+    human.eliminated,
+    phase,
+    settings.inputMode,
+    settings.timerPreset,
+    startAnswerTimer,
+    visibleChars,
+  ]);
 
   const handlePanelSelect = useCallback(
     (optionIdx: number) => {
-      if (phase !== 'human_answering' || !currentQuestion || flashTile) return;
+      if (
+        roundFinalizedRef.current ||
+        answeringLockedRef.current ||
+        phase !== 'human_answering' ||
+        !currentQuestion ||
+        flashTile
+      ) {
+        return;
+      }
+      if (charStep >= currentQuestion.panelAnswer.length) return;
+
       const options = stepPanels[charStep];
       if (!options) return;
       const chosen = options[optionIdx];
@@ -562,7 +657,9 @@ export function QuizArena({
         setEnteredChars(nextEntered);
 
         if (charStep + 1 >= currentQuestion.panelAnswer.length) {
-          // Completed full answer!
+          // Completed full answer! Lock synchronously before concluding.
+          answeringLockedRef.current = true;
+          stopAnswerTimer();
           soundEngine.playCorrect();
           const cloned = participants.map((p) => ({ ...p }));
           const isFirstSolver = correctCountThisRound === 0;
@@ -581,16 +678,14 @@ export function QuizArena({
         } else {
           const nextStep = charStep + 1;
           setCharStep(nextStep);
-          const dur = getStepDurationMs(settings.timerPreset, nextStep);
-          lastTickSecondRef.current = -1;
-          setTimerTotalMs(dur);
-          setTimerRemainingMs(dur);
+          startAnswerTimer(getStepDurationMs(settings.timerPreset, nextStep));
         }
       } else {
+        stopAnswerTimer();
         setFlashTile({ idx: optionIdx, kind: 'wrong' });
         window.setTimeout(() => {
           setFlashTile(null);
-          handleHumanWrong('誤答！');
+          handleHumanWrongRef.current('誤答！');
         }, 320);
       }
     },
@@ -601,7 +696,6 @@ export function QuizArena({
       currentQuestion,
       enteredChars,
       flashTile,
-      handleHumanWrong,
       humanBuzzIndex,
       humanBuzzPct,
       mode,
@@ -609,14 +703,25 @@ export function QuizArena({
       participants,
       phase,
       settings.timerPreset,
+      startAnswerTimer,
       stepPanels,
+      stopAnswerTimer,
     ]
   );
 
   const handleTypingSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    if (phase !== 'human_answering' || !currentQuestion) return;
+    if (
+      roundFinalizedRef.current ||
+      answeringLockedRef.current ||
+      phase !== 'human_answering' ||
+      !currentQuestion
+    ) {
+      return;
+    }
     if (isTypingAnswerMatch(typingInput, currentQuestion)) {
+      answeringLockedRef.current = true;
+      stopAnswerTimer();
       soundEngine.playCorrect();
       const cloned = participants.map((p) => ({ ...p }));
       const isFirstSolver = correctCountThisRound === 0;
@@ -647,7 +752,7 @@ export function QuizArena({
   }, [bestStreak, history, initRound, matchWinnerId, onFinishMatch, participants, qIndex, questions.length]);
 
   const handleSkipRound = () => {
-    if (phase !== 'streaming' || !currentQuestion) return;
+    if (roundFinalizedRef.current || phase !== 'streaming' || !currentQuestion) return;
     concludeRound(
       participants,
       correctCountThisRound > 0 ? 'cpu_took' : 'skipped',
@@ -905,7 +1010,7 @@ export function QuizArena({
                   );
                 })}
               </div>
-              <div style={{ textAlign: 'center', fontSize: '0.76rem', color: 'var(--text-muted)' }}>
+              <div className="desktop-kbd-hint">
                 キーボードの <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> <kbd>4</kbd>（または A/S/D/F）でも選択できます
               </div>
             </>
@@ -962,7 +1067,7 @@ export function QuizArena({
             </span>
             <span className="buzzer-sub">
               {canHumanBuzz
-                ? 'クリック または Space / Enter キーで解答権獲得'
+                ? 'タップ または Space / Enter キーで解答権獲得'
                 : actedIds.includes('human')
                   ? 'この問題は解答済みです'
                   : '待機中...'}

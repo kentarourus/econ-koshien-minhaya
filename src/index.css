@@ -143,8 +143,10 @@ button {
   border-radius: 9px;
   font-size: 0.86rem;
   font-weight: 700;
+  white-space: nowrap;
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 6px;
   transition: all 0.15s ease;
 }
@@ -706,6 +708,9 @@ button {
   font-weight: 900;
   display: grid;
   place-items: center;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
   box-shadow: 0 6px 0 rgba(2, 6, 23, 0.38);
   transition: transform 0.08s ease, border-color 0.12s ease, background 0.12s ease;
 }
@@ -1150,20 +1155,72 @@ button {
   line-height: 1.5;
 }
 
+.desktop-kbd-hint {
+  text-align: center;
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+@media (hover: none) and (pointer: coarse) {
+  .desktop-kbd-hint,
+  .panel-hotkey {
+    display: none;
+  }
+}
+
 @media (max-width: 640px) {
+  .topbar {
+    position: static;
+  }
   .topbar-inner {
-    padding: 8px 12px;
+    padding: 8px 10px;
+    gap: 8px;
+  }
+  .brand-sub {
+    display: none;
+  }
+  .brand-mark {
+    width: 32px;
+    height: 32px;
+    border-radius: 9px;
+  }
+  .brand-title {
+    font-size: 0.92rem;
+  }
+  .nav-tabs {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 4px;
   }
   .nav-tab {
-    padding: 6px 9px;
-    font-size: 0.78rem;
+    padding: 7px 4px;
+    font-size: 0.72rem;
+    gap: 4px;
+  }
+  .topbar-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .main-container {
+    padding: 12px 12px 36px;
+  }
+  .question-stage {
+    padding: 15px;
+    min-height: 130px;
+  }
+  .question-text {
+    min-height: 60px;
+    font-size: 1.05rem;
+    line-height: 1.65;
   }
   .panel-tile {
     height: 76px;
-    font-size: 1.75rem;
+    font-size: 1.8rem;
   }
   .buzzer-btn {
     height: 82px;
     font-size: 1.35rem;
+    touch-action: manipulation;
   }
 }
