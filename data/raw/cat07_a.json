@@ -1,0 +1,469 @@
+[
+  {
+    "id": 481,
+    "category": "personal_insurance",
+    "difficulty": 1,
+    "question": "結婚や住宅取得、老後などのライフイベントを見据え、将来の夢や目標に合わせて生涯の生活設計と資金計画を立てることを何というでしょう？",
+    "answer": "ライフプランニング",
+    "panelAnswer": "らいふぷらんにんぐ",
+    "answerAliases": [
+      "ライフプラン"
+    ],
+    "explanation": "ライフイベント表やキャッシュフロー表を用いて収入と支出を見通し、教育・住宅・老後などの目標実現に備える計画づくりです。",
+    "sourceTag": "FP基礎"
+  },
+  {
+    "id": 482,
+    "category": "personal_insurance",
+    "difficulty": 1,
+    "question": "ファイナンシャル・プランニングにおいて、個人の生涯で特に多額の費用がかかる「教育資金」「住宅資金」「老後資金」の3つをまとめて何というでしょう？",
+    "answer": "人生の三大資金",
+    "panelAnswer": "じんせいのさんだいしきん",
+    "answerAliases": [
+      "三大資金"
+    ],
+    "explanation": "子どもの進学費用、マイホームの取得費用、退職後の生活費は金額が大きく支出時期も重なりやすいため、計画的な準備が重要です。",
+    "sourceTag": "FP基礎"
+  },
+  {
+    "id": 483,
+    "category": "personal_insurance",
+    "difficulty": 1,
+    "question": "ライフイベント表をもとに、現在から将来にわたる年間収入・年間支出・年間収支および貯蓄残高の推移を時系列の一覧表にまとめたものを何というでしょう？",
+    "answer": "キャッシュフロー表",
+    "panelAnswer": "きゃっしゅふろーひょう",
+    "answerAliases": [],
+    "explanation": "物価上昇率や運用利率も加味して将来の家計収支を数値化し、いつ貯蓄が不足するかなどの課題を可視化するために作成します。",
+    "sourceTag": "FP基礎"
+  },
+  {
+    "id": 484,
+    "category": "personal_insurance",
+    "difficulty": 1,
+    "question": "家計管理やキャッシュフロー表の作成において、額面の年収から所得税・住民税および社会保険料を差し引いた、本人が自由に使えるお金を何というでしょう？",
+    "answer": "可処分所得",
+    "panelAnswer": "かしょぶんしょとく",
+    "answerAliases": [
+      "手取り収入",
+      "手取り"
+    ],
+    "explanation": "俗に「手取り収入」と呼ばれ、生活費や貯蓄・投資に回せる実質的な金額を示します。キャッシュフロー表は原則この額で作ります。",
+    "sourceTag": "家計管理"
+  },
+  {
+    "id": 485,
+    "category": "personal_insurance",
+    "difficulty": 1,
+    "question": "家計管理や税金、保険、年金、不動産、資産運用など幅広いお金の知識を持ち、顧客の生活設計に沿った資金計画を助言・立案する専門家を何というでしょう？",
+    "answer": "ファイナンシャル・プランナー（FP）",
+    "panelAnswer": "FP",
+    "answerAliases": [
+      "ファイナンシャルプランナー"
+    ],
+    "explanation": "日本では国家資格のFP技能士（1〜3級）や日本FP協会認定のAFP・CFP資格があり、個人の生活設計を総合的に支援します。",
+    "sourceTag": "FP基礎"
+  },
+  {
+    "id": 486,
+    "category": "personal_insurance",
+    "difficulty": 2,
+    "question": "「終価」「現価」「減債基金」など、複利での資産運用や積立・取り崩し・ローン返済の試算に用いる6種類の係数をまとめて何というでしょう？",
+    "answer": "6つの係数",
+    "panelAnswer": "むっつのけいすう",
+    "answerAliases": [],
+    "explanation": "終価・現価・年金終価・減債基金・資本回収・年金現価の6つを指し、年利率と期間から目標額や返済額を手早く計算できます。",
+    "sourceTag": "FP計算"
+  },
+  {
+    "id": 487,
+    "category": "personal_insurance",
+    "difficulty": 2,
+    "question": "ライフプランニングの試算に用いる6つの係数のひとつで、現在の元本を一定利率で一定期間複利運用したときに「将来いくらになるか」を求めるものは何でしょう？",
+    "answer": "終価係数",
+    "panelAnswer": "しゅうかけいすう",
+    "answerAliases": [],
+    "explanation": "「現在の元本×終価係数＝将来の元利合計」で求められます。例えば100万円を年2%で10年運用した将来の残高を試算できます。",
+    "sourceTag": "FP計算"
+  },
+  {
+    "id": 488,
+    "category": "personal_insurance",
+    "difficulty": 2,
+    "question": "ライフプランニングに用いる6つの係数のひとつで、将来の目標額を一定利率の複利運用で得るために「現在いくらの元本を用意すべきか」を求めるものは何でしょう？",
+    "answer": "現価係数",
+    "panelAnswer": "げんかけいすう",
+    "answerAliases": [],
+    "explanation": "終価係数の逆数にあたり、「目標額×現価係数＝現在必要な元本」となります。教育資金などを一括で準備する際の試算に便利です。",
+    "sourceTag": "FP計算"
+  },
+  {
+    "id": 489,
+    "category": "personal_insurance",
+    "difficulty": 3,
+    "question": "ライフプランニングに用いる6つの係数のひとつで、毎年一定額を積み立てながら一定利率で複利運用を続けたとき、「将来合計いくら貯まるか」を求めるものは何でしょう？",
+    "answer": "年金終価係数",
+    "panelAnswer": "ねんきんしゅうかけいすう",
+    "answerAliases": [],
+    "explanation": "「毎年の積立額×年金終価係数＝将来の積立合計」で計算でき、つみたて投資枠などで毎年定額を積み立てた将来額を試算できます。",
+    "sourceTag": "FP計算"
+  },
+  {
+    "id": 490,
+    "category": "personal_insurance",
+    "difficulty": 3,
+    "question": "ライフプランニングに用いる6つの係数のひとつで、将来の目標額を一定期間後に達成するため、一定利率で複利運用しながら「毎年いくらずつ積み立てるか」を求めるものは何でしょう？",
+    "answer": "減債基金係数",
+    "panelAnswer": "げんさいききんけいすう",
+    "answerAliases": [],
+    "explanation": "年金終価係数の逆数にあたり、「目標額×減債基金係数＝毎年の必要積立額」を求めます。老後資金などの積立計画に用いられます。",
+    "sourceTag": "FP計算"
+  },
+  {
+    "id": 491,
+    "category": "personal_insurance",
+    "difficulty": 3,
+    "question": "ライフプランニングに用いる6つの係数のひとつで、手元の元本を複利運用しながら取り崩す際の「毎年の受取額」や、借入金の「毎年の元利均等返済額」を求めるものは何でしょう？",
+    "answer": "資本回収係数",
+    "panelAnswer": "しほんかいしゅうけいすう",
+    "answerAliases": [],
+    "explanation": "年金現価係数の逆数にあたり、「元本（借入額）×資本回収係数＝毎年の受取額（返済額）」で取崩しやローン試算に使われます。",
+    "sourceTag": "FP計算"
+  },
+  {
+    "id": 492,
+    "category": "personal_insurance",
+    "difficulty": 3,
+    "question": "ライフプランニングに用いる6つの係数のひとつで、複利運用しながら将来の一定期間にわたって毎年一定額を受け取るために、「現在いくらの元本が必要か」を求めるものは何でしょう？",
+    "answer": "年金現価係数",
+    "panelAnswer": "ねんきんげんかけいすう",
+    "answerAliases": [],
+    "explanation": "資本回収係数の逆数にあたり、「希望の年間受取額×年金現価係数＝現在必要な元本」として退職金の必要額などを算出できます。",
+    "sourceTag": "FP計算"
+  },
+  {
+    "id": 493,
+    "category": "personal_insurance",
+    "difficulty": 1,
+    "question": "経済的な理由により修学が困難な学生に対し、学業を継続できるよう国や日本学生支援機構などが学資を給付または貸与する支援制度を何というでしょう？",
+    "answer": "奨学金",
+    "panelAnswer": "しょうがくきん",
+    "answerAliases": [],
+    "explanation": "返還不要の「給付型」と卒業後に返還する「貸与型」があり、授業料や生活費を補って進学機会を広げる役割を担っています。",
+    "sourceTag": "教育資金"
+  },
+  {
+    "id": 494,
+    "category": "personal_insurance",
+    "difficulty": 1,
+    "question": "経済的支援が必要な学生を対象とする奨学金制度のうち、貸与型とは異なり、原則として卒業後の返還義務がないタイプを何というでしょう？",
+    "answer": "給付型奨学金",
+    "panelAnswer": "きゅうふがたしょうがくきん",
+    "answerAliases": [],
+    "explanation": "住民税非課税世帯やそれに準ずる世帯などを対象とした国の修学支援新制度でも採用され、授業料減免と併せて支援が行われます。",
+    "sourceTag": "教育資金"
+  },
+  {
+    "id": 495,
+    "category": "personal_insurance",
+    "difficulty": 1,
+    "question": "学生本人が契約者となって進学資金を借り入れ、給付型とは異なり卒業後に原則として本人が分割して返還する義務を負う奨学金を何というでしょう？",
+    "answer": "貸与型奨学金",
+    "panelAnswer": "たいよがたしょうがくきん",
+    "answerAliases": [],
+    "explanation": "日本学生支援機構では無利子の「第一種」と有利子の「第二種」があり、返済が滞ると延滞金や信用情報への影響が生じます。",
+    "sourceTag": "教育資金"
+  },
+  {
+    "id": 496,
+    "category": "personal_insurance",
+    "difficulty": 2,
+    "question": "日本学生支援機構（JASSO）の貸与型奨学金のうち、比較的厳しい学力・家計基準を満たすことで、在学中も卒業後も無利子で借りられるものは何でしょう？",
+    "answer": "第一種奨学金",
+    "panelAnswer": "だいいっしゅしょうがくきん",
+    "answerAliases": [],
+    "explanation": "返還時に利息がつかないため総返済額は借りた元本と同額にとどまり、低所得世帯向けに所得連動返還方式を選択することもできます。",
+    "sourceTag": "JASSO奨学金"
+  },
+  {
+    "id": 497,
+    "category": "personal_insurance",
+    "difficulty": 2,
+    "question": "日本学生支援機構（JASSO）の貸与型奨学金のうち、第一種より基準が緩やかで多くの学生が利用でき、卒業後は年3%を上限に利息付きで返還するものは何でしょう？",
+    "answer": "第二種奨学金",
+    "panelAnswer": "だいにしゅしょうがくきん",
+    "answerAliases": [],
+    "explanation": "在学中は無利子ですが、貸与終了後に利率見直し方式または利率固定方式で決まった利息（上限年3%）を加えて返還します。",
+    "sourceTag": "JASSO奨学金"
+  },
+  {
+    "id": 498,
+    "category": "personal_insurance",
+    "difficulty": 1,
+    "question": "2004年に日本育英会などを統合して発足し、大学や専門学校生向けの公的奨学金事業や留学生支援を行う文部科学省所管の独立行政法人は何でしょう？",
+    "answer": "JASSO（日本学生支援機構）",
+    "panelAnswer": "JASSO",
+    "answerAliases": [
+      "日本学生支援機構"
+    ],
+    "explanation": "給付型・貸与型の奨学金貸与や返還管理を中心業務とし、経済的理由で修学が困難な学生の進学・修学を国レベルで支えています。",
+    "sourceTag": "教育資金"
+  },
+  {
+    "id": 499,
+    "category": "personal_insurance",
+    "difficulty": 1,
+    "question": "学生本人が借りる奨学金とは異なり、保護者などが契約者となって入学金や授業料を金融機関や日本政策金融公庫から借り入れる融資制度を何というでしょう？",
+    "answer": "教育ローン",
+    "panelAnswer": "きょういくろーん",
+    "answerAliases": [
+      "国の教育ローン"
+    ],
+    "explanation": "日本政策金融公庫の「教育一般貸付（国の教育ローン）」や民間銀行の商品があり、入学前のまとまった支出にも一括で対応できます。",
+    "sourceTag": "教育資金"
+  },
+  {
+    "id": 500,
+    "category": "personal_insurance",
+    "difficulty": 1,
+    "question": "マイホームの購入や新築・増改築にあたり、変動金利や固定金利を選んで銀行などの金融機関から長期間かけて返済する個人向け融資を何というでしょう？",
+    "answer": "住宅ローン",
+    "panelAnswer": "じゅうたくろーん",
+    "answerAliases": [],
+    "explanation": "購入物件に抵当権を設定するため無担保融資より低金利で借りられ、一定条件を満たすと年末残高に応じた税額控除も受けられます。",
+    "sourceTag": "住宅資金"
+  },
+  {
+    "id": 501,
+    "category": "personal_insurance",
+    "difficulty": 1,
+    "question": "住宅金融支援機構と民間金融機関が提携して提供し、最長35年まで借入時に完済までの金利と返済額が確定する全期間固定金利型住宅ローンを何というでしょう？",
+    "answer": "フラット35",
+    "panelAnswer": "ふらっと35",
+    "answerAliases": [
+      "FLAT35"
+    ],
+    "explanation": "返済途中で市場金利が上昇しても返済額が変わらないため資金計画が立てやすく、保証人不要・繰上返済手数料無料などの特徴があります。",
+    "sourceTag": "住宅資金"
+  },
+  {
+    "id": 502,
+    "category": "personal_insurance",
+    "difficulty": 2,
+    "question": "住宅ローンなどの返済方式のうち、金利が変わらなければ「元金と利息を合わせた毎月の返済総額」が完済まで一定となる方式を何というでしょう？",
+    "answer": "元利均等返済",
+    "panelAnswer": "がんりきんとうへんさい",
+    "answerAliases": [],
+    "explanation": "毎月の支出が一定で家計管理がしやすい反面、当初は返済額に占める利息の割合が高いため、元金均等返済より総返済額は多くなります。",
+    "sourceTag": "住宅資金"
+  },
+  {
+    "id": 503,
+    "category": "personal_insurance",
+    "difficulty": 2,
+    "question": "住宅ローンなどの返済方式のうち、毎月返済する「元金部分」を同額にし、残高に応じた利息を上乗せするため、総返済額を抑えられる方式を何というでしょう？",
+    "answer": "元金均等返済",
+    "panelAnswer": "がんきんきんとうへんさい",
+    "answerAliases": [],
+    "explanation": "返済が進むにつれて利息が減り毎月の支払額も軽くなりますが、返済開始当初の金額が大きいため、借入時の審査基準が高くなりがちです。",
+    "sourceTag": "住宅資金"
+  },
+  {
+    "id": 504,
+    "category": "personal_insurance",
+    "difficulty": 1,
+    "question": "住宅ローンの契約者が返済途中で死亡または所定の高度障害状態になったとき、保険金でローンの残債をすべて弁済する仕組みの保険を何というでしょう？",
+    "answer": "団体信用生命保険（団信）",
+    "panelAnswer": "だんしん",
+    "answerAliases": [
+      "団体信用生命保険"
+    ],
+    "explanation": "多くの民間住宅ローンでは加入が融資条件となっており、近年はがん・三大疾病・就業不能などへの保障を加えた特約付きも増えています。",
+    "sourceTag": "住宅資金"
+  },
+  {
+    "id": 505,
+    "category": "personal_insurance",
+    "difficulty": 1,
+    "question": "住宅ローンなどで、毎月の決められた約定返済とは別に、手元の余裕資金を使って借入元本の一部または全部を前倒しで返すことを何というでしょう？",
+    "answer": "繰り上げ返済",
+    "panelAnswer": "くりあげへんさい",
+    "answerAliases": [
+      "繰上返済"
+    ],
+    "explanation": "支払った金額がすべて元本の減少に充てられるため、以後の利息を大きく減らせる効果があり、期間短縮型と返済額軽減型があります。",
+    "sourceTag": "住宅資金"
+  },
+  {
+    "id": 506,
+    "category": "personal_insurance",
+    "difficulty": 1,
+    "question": "住宅や自動車などをローンで購入する際、借入額を減らして審査や金利面を有利にするため、購入代金の一部として最初に現金で支払う自己資金を何というでしょう？",
+    "answer": "頭金",
+    "panelAnswer": "あたまきん",
+    "answerAliases": [],
+    "explanation": "物件価格の1〜2割程度を用意するのが一般的とされ、多く入れるほど毎月の返済額や総利息を抑えられ、審査にも通りやすくなります。",
+    "sourceTag": "住宅資金"
+  },
+  {
+    "id": 507,
+    "category": "personal_insurance",
+    "difficulty": 1,
+    "question": "借金や賃貸契約の保証人のうち、「まず主債務者に請求せよ」と主張する催告の抗弁権や検索の抗弁権を持たず、主債務者と同等の返済義務を負う立場は何でしょう？",
+    "answer": "連帯保証人",
+    "panelAnswer": "れんたいほしょうにん",
+    "answerAliases": [],
+    "explanation": "通常の保証人と異なり分別の利益もないため、主債務者が返済できなくなると債権者から直ちに全額の支払いを求められる重い責任を負います。",
+    "sourceTag": "ローン・契約"
+  },
+  {
+    "id": 508,
+    "category": "personal_insurance",
+    "difficulty": 1,
+    "question": "生命保険や損害保険において、将来のリスクに対する保障を得るための対価として、契約者が毎月・毎年または一括で保険会社に払い込むお金を何というでしょう？",
+    "answer": "保険料",
+    "panelAnswer": "ほけんりょう",
+    "answerAliases": [],
+    "explanation": "保険会社が支払う「保険金」と混同しやすい用語ですが、契約者が支払う掛金を指し、純保険料と付加保険料の2つで構成されています。",
+    "sourceTag": "保険基礎"
+  },
+  {
+    "id": 509,
+    "category": "personal_insurance",
+    "difficulty": 1,
+    "question": "契約者が払う保険料に対し、入院時の「給付金」とは別に、死亡・満期や火災事故など契約上の事由が生じた際に保険会社から受取人へ支払われるお金は何でしょう？",
+    "answer": "保険金",
+    "panelAnswer": "ほけんきん",
+    "answerAliases": [],
+    "explanation": "生命保険では死亡や満期など契約が終了する事由で支払われるものを指し、入院・手術など契約が継続する事由で支払われるものは給付金と呼びます。",
+    "sourceTag": "保険基礎"
+  },
+  {
+    "id": 510,
+    "category": "personal_insurance",
+    "difficulty": 2,
+    "question": "サイコロを振る回数を増やすと各目の出る確率が6分の1に近づくように、多くの加入者を集めることで事故発生率を安定的に予測できる保険の基本法則は何でしょう？",
+    "answer": "大数の法則",
+    "panelAnswer": "たいすうのほうそく",
+    "answerAliases": [],
+    "explanation": "少人数では予測不能な偶然の出来事も、母集団を大きくすれば一定の確率に収束する性質を活かし、保険制度の安定的な運営を支えています。",
+    "sourceTag": "保険数理"
+  },
+  {
+    "id": 511,
+    "category": "personal_insurance",
+    "difficulty": 2,
+    "question": "大数の法則とともに保険制度を支える原則で、契約者全体の保険料と運用益の合計が、支払う保険金と事業費の合計と等しくなるよう設計することを何というでしょう？",
+    "answer": "収支相当の原則",
+    "panelAnswer": "しゅうしそうとうのげんそく",
+    "answerAliases": [],
+    "explanation": "保険料の算定において、保険会社が不当に儲けすぎたり破綻したりしないよう、収入総額と支出総額のバランスを保つ重要なルールです。",
+    "sourceTag": "保険数理"
+  },
+  {
+    "id": 512,
+    "category": "personal_insurance",
+    "difficulty": 1,
+    "question": "保険業法で「第一分野」に分類され、被保険者の死亡や一定期間までの生存など「人の生死」に関して定額の支払いを約束する保険を総称して何というでしょう？",
+    "answer": "生命保険",
+    "panelAnswer": "せいめいほけん",
+    "answerAliases": [
+      "生保"
+    ],
+    "explanation": "一定期間だけ保障する「定期保険」、一生涯続く「終身保険」、貯蓄性を備えた「養老保険」などが基本の3類型として挙げられます。",
+    "sourceTag": "保険"
+  },
+  {
+    "id": 513,
+    "category": "personal_insurance",
+    "difficulty": 1,
+    "question": "生命保険の基本3類型のひとつで、一定期間のみ死亡保障があり、満期による支払金がない代わりに割安な負担で大きな保障を得られる保険は何でしょう？",
+    "answer": "定期保険",
+    "panelAnswer": "ていきほけん",
+    "answerAliases": [
+      "掛け捨て型保険"
+    ],
+    "explanation": "子育て期間中など大きな保障が必要な時期に手頃な保険料で備えられる「掛け捨て型」の保険で、保障期間の終了をもって契約は満了します。",
+    "sourceTag": "生命保険"
+  },
+  {
+    "id": 514,
+    "category": "personal_insurance",
+    "difficulty": 1,
+    "question": "生命保険の基本3類型のひとつで、保障期間に終わりがなく一生涯にわたって死亡保障が続き、途中解約時には解約返戻金も受け取れる貯蓄性のある保険は何でしょう？",
+    "answer": "終身保険",
+    "panelAnswer": "しゅうしんほけん",
+    "answerAliases": [],
+    "explanation": "必ず保険金が支払われるため定期保険より保険料は高めですが、葬儀費用の準備や老後資金・相続対策の資産形成にも活用されます。",
+    "sourceTag": "生命保険"
+  },
+  {
+    "id": 515,
+    "category": "personal_insurance",
+    "difficulty": 2,
+    "question": "定期保険・終身保険と並ぶ基本3類型のひとつで、保障期間内に死亡しても、満期まで生存しても同額が受け取れる生死混合の生命保険は何でしょう？",
+    "answer": "養老保険",
+    "panelAnswer": "ようろうほけん",
+    "answerAliases": [],
+    "explanation": "死亡保障と貯蓄の両方を確実に兼ね備えるため、同条件の定期保険や終身保険と比べて保険料が最も高くなる傾向があります。",
+    "sourceTag": "生命保険"
+  },
+  {
+    "id": 516,
+    "category": "personal_insurance",
+    "difficulty": 2,
+    "question": "定期保険の一種で、被保険者が死亡した際に一括ではなく、期間満了まで毎月給料のように年金形式で受け取ることで割安に備えられる保険は何でしょう？",
+    "answer": "収入保障保険",
+    "panelAnswer": "しゅうにゅうほしょうほけん",
+    "answerAliases": [],
+    "explanation": "時間の経過とともに残存期間の受取総額が減少する三角形状の保障設計により、通常の定期保険より抑えた保険料で遺族の生活費を備えられます。",
+    "sourceTag": "生命保険"
+  },
+  {
+    "id": 517,
+    "category": "personal_insurance",
+    "difficulty": 1,
+    "question": "公的保障でまかないきれない差額ベッド代や先進医療費などに備え、病気やケガによる入院・手術時に給付金を受け取れる第三分野の民間保険は何でしょう？",
+    "answer": "医療保険",
+    "panelAnswer": "いりょうほけん",
+    "answerAliases": [],
+    "explanation": "公的医療保険の自己負担分や入院時の諸費用を補う目的で加入され、日額数千円の入院給付金や手術給付金、先進医療特約などが一般的です。",
+    "sourceTag": "第三分野保険"
+  },
+  {
+    "id": 518,
+    "category": "personal_insurance",
+    "difficulty": 1,
+    "question": "悪性新生物と診断確定された際の一時金や通院・抗がん剤治療の保障に特化し、加入から通常90日間の免責期間が設けられることが多い第三分野の保険は何でしょう？",
+    "answer": "がん保険",
+    "panelAnswer": "がんほけん",
+    "answerAliases": [],
+    "explanation": "契約直前の発病によるモラルハザードを防ぐため約90日の待機期間が設定されるのが特徴で、診断確定時のまとまった一時金が主力です。",
+    "sourceTag": "第三分野保険"
+  },
+  {
+    "id": 519,
+    "category": "personal_insurance",
+    "difficulty": 1,
+    "question": "保険業法で「第二分野」に分類され、火災・交通事故・自然災害など偶然の事故によって生じた財産上の実際の被害を補填する保険を総称して何というでしょう？",
+    "answer": "損害保険",
+    "panelAnswer": "そんがいほけん",
+    "answerAliases": [
+      "損保"
+    ],
+    "explanation": "火災保険・自動車保険・賠償責任保険などが代表例で、定額払いが基本の生命保険とは異なり、実際の損害額に応じた実損填補が原則です。",
+    "sourceTag": "日本損害保険協会"
+  },
+  {
+    "id": 520,
+    "category": "personal_insurance",
+    "difficulty": 2,
+    "question": "損害保険において「利得禁止」の考え方に基づき、契約した保険金額を上限として実際に発生した損害額のみを補償する原則を何というでしょう？",
+    "answer": "実損填補",
+    "panelAnswer": "じっそんてんぽ",
+    "answerAliases": [
+      "実損払い"
+    ],
+    "explanation": "同じ建物に複数の火災保険をかけても実際の損害額を超えて保険金は受け取れず、保険を悪用した利得を防ぐ役割を果たしています。",
+    "sourceTag": "日本損害保険協会"
+  }
+]

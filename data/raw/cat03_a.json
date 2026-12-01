@@ -1,0 +1,485 @@
+[
+  {
+    "id": 161,
+    "category": "micro_theory",
+    "difficulty": 1,
+    "question": "縦軸に価格、横軸に数量をとって市場を描くとき、消費者が買いたい数量と価格の関係を表した、通常は右下がりになるグラフを何という？",
+    "answer": "需要曲線",
+    "panelAnswer": "じゅようきょくせん",
+    "answerAliases": [],
+    "explanation": "一般に価格が下がるほど消費者の購入希望量が増えるため、縦軸に価格・横軸に数量をとると右下がりに描かれます。",
+    "sourceTag": "ミクロ基礎"
+  },
+  {
+    "id": 162,
+    "category": "micro_theory",
+    "difficulty": 1,
+    "question": "価格が上がるほど利潤を見込んで増産するため、縦軸に価格・横軸に数量をとると右上がりになる、売り手の販売希望量を表すグラフを何という？",
+    "answer": "供給曲線",
+    "panelAnswer": "きょうきゅうきょくせん",
+    "answerAliases": [],
+    "explanation": "価格が高いほど企業は多くの財を売りたがるため、価格と販売希望量の関係は一般に右上がりのグラフとして表されます。",
+    "sourceTag": "ミクロ基礎"
+  },
+  {
+    "id": 163,
+    "category": "micro_theory",
+    "difficulty": 1,
+    "question": "自由な市場取引において、買い手の希望数量と売り手の希望数量がちょうど一致して過不足が生じないときの取引価格を何という？",
+    "answer": "均衡価格",
+    "panelAnswer": "きんこうかかく",
+    "answerAliases": [],
+    "explanation": "需要曲線と供給曲線が交わる点で決まる価格であり、超過需要も超過供給も起きない安定した市場の状態を示します。",
+    "sourceTag": "ミクロ基礎"
+  },
+  {
+    "id": 164,
+    "category": "micro_theory",
+    "difficulty": 1,
+    "question": "市場価格が均衡水準より低いときに生じる、売り手の供給量を買い手の需要量が上回っている不均衡な状態を経済学で何という？",
+    "answer": "超過需要",
+    "panelAnswer": "ちょうかじゅよう",
+    "answerAliases": [
+      "品不足"
+    ],
+    "explanation": "買いたい人が多いため価格には上昇圧力がかかり、市場メカニズムが働く環境ではやがて均衡価格へと調整されます。",
+    "sourceTag": "ミクロ基礎"
+  },
+  {
+    "id": 165,
+    "category": "micro_theory",
+    "difficulty": 1,
+    "question": "市場価格が均衡水準より高いときに生じる、買い手の需要量を売り手の供給量が上回り、商品が余っている状態を経済学で何という？",
+    "answer": "超過供給",
+    "panelAnswer": "ちょうかきょうきゅう",
+    "answerAliases": [
+      "売れ残り"
+    ],
+    "explanation": "売りたい量に対して買い手が少なく売れ残りが生じるため、値下げ圧力によって市場は均衡価格へと向かいます。",
+    "sourceTag": "ミクロ基礎"
+  },
+  {
+    "id": 166,
+    "category": "micro_theory",
+    "difficulty": 2,
+    "question": "生活必需品では小さく贅沢品では大きくなる傾向がある、価格が1％変化したときに需要量が何％変化するかの度合いを示す指標は何？",
+    "answer": "需要の価格弾力性",
+    "panelAnswer": "かかくのだんりょくせい",
+    "answerAliases": [
+      "価格弾力性"
+    ],
+    "explanation": "「需要量の変化率÷価格の変化率」の絶対値で求められ、1より大きい場合は弾力的、1より小さい場合は非弾力的と呼ばれます。",
+    "sourceTag": "ミクロ基礎"
+  },
+  {
+    "id": 167,
+    "category": "micro_theory",
+    "difficulty": 1,
+    "question": "バターとマーガリン、コーヒーと紅茶のように互いに代わりとして消費でき、一方が値上がりするともう一方の需要が増える財を何という？",
+    "answer": "代替財",
+    "panelAnswer": "だいたいざい",
+    "answerAliases": [],
+    "explanation": "交差価格弾力性が正となる関係で、ある商品の価格上昇がライバル商品の需要増加につながる組み合わせを指します。",
+    "sourceTag": "消費者理論"
+  },
+  {
+    "id": 168,
+    "category": "micro_theory",
+    "difficulty": 1,
+    "question": "コーヒーと砂糖、ゲーム機本体とソフトのようにセットで消費されるため、一方が値上がりするともう一方の需要が減る財を何という？",
+    "answer": "補完財",
+    "panelAnswer": "ほかんざい",
+    "answerAliases": [],
+    "explanation": "交差価格弾力性が負となる関係で、片方の値上がりにより両方を合わせた消費が控えられ、他方の需要も落ち込みます。",
+    "sourceTag": "消費者理論"
+  },
+  {
+    "id": 169,
+    "category": "micro_theory",
+    "difficulty": 2,
+    "question": "需要の所得弾力性が正の値をとり、消費者の所得が増えるにつれて購入量も増えていく一般的な財を経済学で何という？",
+    "answer": "上級財",
+    "panelAnswer": "じょうきゅうざい",
+    "answerAliases": [
+      "正常財"
+    ],
+    "explanation": "多くの財やサービスがこれに該当し、所得増加に伴って需要が増えることから「正常財」とも呼ばれます。",
+    "sourceTag": "消費者理論"
+  },
+  {
+    "id": 170,
+    "category": "micro_theory",
+    "difficulty": 2,
+    "question": "需要の所得弾力性が負の値をとり、消費者の所得が増えるとかえって購入量が減っていく性質を持つ財を経済学で何という？",
+    "answer": "下級財",
+    "panelAnswer": "かきゅうざい",
+    "answerAliases": [
+      "劣等財"
+    ],
+    "explanation": "所得が増えるとより質の高い代替品へ消費が移るため需要が減る財を指し、「劣等財」とも呼ばれます。",
+    "sourceTag": "消費者理論"
+  },
+  {
+    "id": 171,
+    "category": "micro_theory",
+    "difficulty": 3,
+    "question": "強烈な下級財としての所得効果が代替効果を上回り、価格が上がるとかえって需要量が増える極めて特殊な財を、イギリスの統計学者の名から何という？",
+    "answer": "ギッフェン財",
+    "panelAnswer": "ぎっふぇんざい",
+    "answerAliases": [],
+    "explanation": "所得の大半を占める主食などが値上がりして実質所得が下がると、高価な副食を諦めてその財を多く買うために生じます。",
+    "sourceTag": "消費者理論"
+  },
+  {
+    "id": 172,
+    "category": "micro_theory",
+    "difficulty": 2,
+    "question": "高級時計や宝石のように、価格が高いほどステータスを誇示でき購入意欲が高まる消費者の心理効果を、アメリカの経済学者の名から何という？",
+    "answer": "ヴェブレン効果",
+    "panelAnswer": "べぶれんこうか",
+    "answerAliases": [
+      "顕示的消費"
+    ],
+    "explanation": "ソースティン・ヴェブレンが『有閑階級の理論』で論じた顕示的消費に由来し、高価格が品質や地位の証となる現象です。",
+    "sourceTag": "消費行動"
+  },
+  {
+    "id": 173,
+    "category": "micro_theory",
+    "difficulty": 2,
+    "question": "「他人と同じものは持ちたくない」という心理から、多くの人が購入して普及するほど希少性が薄れて需要が下がる現象を何という？",
+    "answer": "スノッブ効果",
+    "panelAnswer": "すのっぶこうか",
+    "answerAliases": [],
+    "explanation": "ハーヴェイ・ライベンシュタインが分類した消費行動の一つで、限定品や一点物の人気が高い背景を説明します。",
+    "sourceTag": "消費行動"
+  },
+  {
+    "id": 174,
+    "category": "micro_theory",
+    "difficulty": 1,
+    "question": "行列ができる店にさらに人が集まるように、多くの人が支持しているものほど自分も欲しくなる流行の増幅効果を何という？",
+    "answer": "バンドワゴン効果",
+    "panelAnswer": "ばんどわごんこうか",
+    "answerAliases": [],
+    "explanation": "音楽隊の先頭車に人が追随する様子に由来し、消費者の同調心理によって需要が雪だるま式に増える効果です。",
+    "sourceTag": "消費行動"
+  },
+  {
+    "id": 175,
+    "category": "micro_theory",
+    "difficulty": 2,
+    "question": "消費全体から得る満足度とは別に、ある財をあと1単位だけ追加して消費したときに新たに増える満足度のことを経済学で何という？",
+    "answer": "限界効用",
+    "panelAnswer": "げんかいこうよう",
+    "answerAliases": [],
+    "explanation": "消費量の変化に対する総効用の増加分を表し、消費者は価格とこの値が釣り合う点まで財を購入しようとします。",
+    "sourceTag": "消費者理論"
+  },
+  {
+    "id": 176,
+    "category": "micro_theory",
+    "difficulty": 2,
+    "question": "渇いた喉に飲む1杯目の水に比べ、2杯目、3杯目と消費量が増えるほど追加1単位から得る満足度が小さくなる法則を何という？",
+    "answer": "限界効用逓減の法則",
+    "panelAnswer": "げんかいこうようていげん",
+    "answerAliases": [],
+    "explanation": "消費を重ねるごとに満足度の伸びが鈍化する経験則で、需要曲線が右下がりになる理由を説明する基礎原理です。",
+    "sourceTag": "消費者理論"
+  },
+  {
+    "id": 177,
+    "category": "micro_theory",
+    "difficulty": 2,
+    "question": "リンゴとミカンなど、消費者にまったく同じ満足度をもたらす2種類の財の組み合わせをグラフ上で結んで描いた線を何という？",
+    "answer": "無差別曲線",
+    "panelAnswer": "むさべつきょくせん",
+    "answerAliases": [],
+    "explanation": "通常は原点に向かって凸の右下がりとなり、より右上にあるほど高い効用水準を表すため消費者の選好を分析できます。",
+    "sourceTag": "消費者理論"
+  },
+  {
+    "id": 178,
+    "category": "micro_theory",
+    "difficulty": 2,
+    "question": "与えられた所得と2つの財の価格のもとで、収入をすべて使い切って購入できる2財の組み合わせをグラフ上に描いた直線を何という？",
+    "answer": "予算制約線",
+    "panelAnswer": "よさんせいやくせん",
+    "answerAliases": [],
+    "explanation": "傾きは2財の価格比を表し、この直線と無差別曲線が接する点で消費者の効用が最大化され、最適消費量が決まります。",
+    "sourceTag": "消費者理論"
+  },
+  {
+    "id": 179,
+    "category": "micro_theory",
+    "difficulty": 1,
+    "question": "大学へ進学せずに働いていれば得られたはずの収入のように、ある選択をしたことで諦めた次善の選択肢が持つ価値を何という？",
+    "answer": "機会費用",
+    "panelAnswer": "きかいひよう",
+    "answerAliases": [
+      "オポチュニティコスト"
+    ],
+    "explanation": "実際に支払う会計上のコストだけでなく、選ばなかった最良の行動から得られたはずの利益も含めて判断する考え方です。",
+    "sourceTag": "ミクロ基礎"
+  },
+  {
+    "id": 180,
+    "category": "micro_theory",
+    "difficulty": 1,
+    "question": "コンコルド効果の背景にもある、すでに支払ってしまい今後どのような決断をしても二度と回収できない費用のことを何という？",
+    "answer": "サンクコスト",
+    "panelAnswer": "サンクコスト",
+    "answerAliases": [
+      "埋没費用"
+    ],
+    "explanation": "日本語では「埋没費用」と呼ばれ、合理的な意思決定では過去の支出にとらわれず将来の費用と便益のみで判断すべきとされます。",
+    "sourceTag": "ミクロ・意思決定"
+  },
+  {
+    "id": 181,
+    "category": "micro_theory",
+    "difficulty": 2,
+    "question": "企業が財の生産量をあと1単位増やすときに追加で生じる費用のことで、完全競争下で価格と一致させると利潤が最大化されるのは何？",
+    "answer": "限界費用",
+    "panelAnswer": "げんかいひよう",
+    "answerAliases": [
+      "MC"
+    ],
+    "explanation": "英語の頭文字から「MC」と略され、総費用の増加分を生産量の増加分で割った値として求められます。",
+    "sourceTag": "生産者理論"
+  },
+  {
+    "id": 182,
+    "category": "micro_theory",
+    "difficulty": 1,
+    "question": "工場の地代や設備の減価償却費のように、生産量がゼロでも大量生産でも関係なく一定額が発生する費用を経済学で何という？",
+    "answer": "固定費用",
+    "panelAnswer": "こていひよう",
+    "answerAliases": [
+      "FC"
+    ],
+    "explanation": "英語の略称では「FC」と呼ばれ、短期の生産計画において操業を続けても休止しても変わらず負担するコストです。",
+    "sourceTag": "生産者理論"
+  },
+  {
+    "id": 183,
+    "category": "micro_theory",
+    "difficulty": 1,
+    "question": "生産を止めたときにはゼロになり、原材料費や出来高払いの人件費のように生産量の増加に伴って増える費用を経済学で何という？",
+    "answer": "可変費用",
+    "panelAnswer": "かへんひよう",
+    "answerAliases": [
+      "VC"
+    ],
+    "explanation": "英語の略称では「VC」と呼ばれ、生産量に応じて変化しない固定費用と合計したものが企業の「総費用」となります。",
+    "sourceTag": "生産者理論"
+  },
+  {
+    "id": 184,
+    "category": "micro_theory",
+    "difficulty": 1,
+    "question": "大量生産によって設備の稼働効率や購買力が高まり、生産規模を拡大するほど製品1単位あたりの平均費用が下がる現象を何という？",
+    "answer": "規模の経済",
+    "panelAnswer": "きぼのけいざい",
+    "answerAliases": [
+      "スケールメリット"
+    ],
+    "explanation": "「スケールメリット」とも呼ばれ、単一製品の量産によってコスト競争力を高める企業の強みを説明します。",
+    "sourceTag": "企業理論"
+  },
+  {
+    "id": 185,
+    "category": "micro_theory",
+    "difficulty": 2,
+    "question": "設備や販売網、ノウハウを共有することで、複数の事業を別々の企業で行うより1社で多角的に手掛ける方が総費用が安くなる現象を何という？",
+    "answer": "範囲の経済",
+    "panelAnswer": "はんいのけいざい",
+    "answerAliases": [],
+    "explanation": "「規模の経済」が単一製品の量産効果を指すのに対し、こちらは多角化によるシナジー効果を指す概念です。",
+    "sourceTag": "企業理論"
+  },
+  {
+    "id": 186,
+    "category": "micro_theory",
+    "difficulty": 2,
+    "question": "電話やSNS、OSのように、利用者が増えるほど通信相手や対応ソフトが増え、サービス自体の価値が高まる性質を経済学で何という？",
+    "answer": "ネットワーク外部性",
+    "panelAnswer": "ねっとわーくがいぶせい",
+    "answerAliases": [
+      "ネットワーク効果"
+    ],
+    "explanation": "「ネットワーク効果」とも呼ばれ、プラットフォーマーが勝者総取りの市場シェアを築きやすい要因となります。",
+    "sourceTag": "デジタル経済"
+  },
+  {
+    "id": 187,
+    "category": "micro_theory",
+    "difficulty": 2,
+    "question": "消費者が「ここまでなら払ってもよい」と考える最高支払意思額から、実際に支払った金額を差し引いて得られる得の大きさを何という？",
+    "answer": "消費者余剰",
+    "panelAnswer": "しょうひしゃよじょう",
+    "answerAliases": [],
+    "explanation": "グラフ上では需要曲線の下側で市場価格より上の三角形の面積として表され、買い手の満足の純増分を示します。",
+    "sourceTag": "厚生経済学"
+  },
+  {
+    "id": 188,
+    "category": "micro_theory",
+    "difficulty": 2,
+    "question": "売り手が実際に得た販売収入から、各単位の供給に必要な最低限の費用である限界費用の合計を差し引いた経済的利益を何という？",
+    "answer": "生産者余剰",
+    "panelAnswer": "せいさんしゃよじょう",
+    "answerAliases": [],
+    "explanation": "グラフでは供給曲線の上側で市場価格より下の面積に該当し、利潤に固定費用を加えた大きさとも一致します。",
+    "sourceTag": "厚生経済学"
+  },
+  {
+    "id": 189,
+    "category": "micro_theory",
+    "difficulty": 3,
+    "question": "課税や価格規制、独占などによって市場の取引が歪められた結果、社会全体で誰の利益にもならず消えてしまう総余剰の損失分を何という？",
+    "answer": "死荷重",
+    "panelAnswer": "しかじゅう",
+    "answerAliases": [
+      "デッドウェイトロス",
+      "厚生損失"
+    ],
+    "explanation": "「デッドウェイトロス」や「厚生損失」とも呼ばれ、完全競争均衡と比べて社会的余剰がどれだけ減ったかを示します。",
+    "sourceTag": "厚生経済学"
+  },
+  {
+    "id": 190,
+    "category": "micro_theory",
+    "difficulty": 2,
+    "question": "他の誰かの効用を犠牲にしなければ、もはや誰一人の効用も高められない効率的な資源配分の状態を、イタリアの経済学者の名から何という？",
+    "answer": "パレート最適",
+    "panelAnswer": "ぱれーとさいてき",
+    "answerAliases": [
+      "パレート効率性"
+    ],
+    "explanation": "ヴィルフレド・パレートに由来する概念で、市場に無駄が残っていない状態を指しますが所得分配の公平性とは別問題です。",
+    "sourceTag": "厚生経済学"
+  },
+  {
+    "id": 191,
+    "category": "micro_theory",
+    "difficulty": 1,
+    "question": "無数の参加者が同質の財を自由な参入・退出のもとで取引し、誰も価格を操作できない理想的な市場形態を何という？",
+    "answer": "完全競争市場",
+    "panelAnswer": "かんぜんきょうそうしじょう",
+    "answerAliases": [],
+    "explanation": "「一物一価の法則」が成り立ち、自由取引のもとで総余剰が最大化されてパレート最適な資源配分が実現します。",
+    "sourceTag": "市場構造"
+  },
+  {
+    "id": 192,
+    "category": "micro_theory",
+    "difficulty": 2,
+    "question": "完全競争市場において市場全体の需給で決まった価格に逆らえず、与えられた価格をそのまま受け入れて行動するしかない経済主体を何という？",
+    "answer": "プライステイカー",
+    "panelAnswer": "プライステイカー",
+    "answerAliases": [
+      "価格受容者"
+    ],
+    "explanation": "日本語では「価格受容者」と呼ばれ、自社の生産量を変えても市場価格に影響を与えられないほど規模が小さい主体を指します。",
+    "sourceTag": "市場構造"
+  },
+  {
+    "id": 193,
+    "category": "micro_theory",
+    "difficulty": 1,
+    "question": "市場に競争相手となる他の売り手がなく、たった1社の企業が財の供給を一手に握って強い価格決定力を持つ市場形態を何という？",
+    "answer": "独占",
+    "panelAnswer": "どくせん",
+    "answerAliases": [
+      "独占市場"
+    ],
+    "explanation": "供給量を絞って限界収入と限界費用が一致する点で価格を高く設定するため、完全競争より生産量が減り死荷重が生じます。",
+    "sourceTag": "市場構造"
+  },
+  {
+    "id": 194,
+    "category": "micro_theory",
+    "difficulty": 1,
+    "question": "日本の携帯電話大手キャリアやビール業界のように、ごく少数の大企業が市場の大部分のシェアを占めて競争する市場形態を何という？",
+    "answer": "寡占",
+    "panelAnswer": "かせん",
+    "answerAliases": [
+      "寡占市場"
+    ],
+    "explanation": "価格競争を避けるため価格の下方硬直性が起きやすく、大手1社の値上げに他社が追随する協調的行動も見られます。",
+    "sourceTag": "市場構造"
+  },
+  {
+    "id": 195,
+    "category": "micro_theory",
+    "difficulty": 3,
+    "question": "ラーメン店や美容室のように、参入障壁は低く多数の事業者が存在する一方、ブランドや味の違いによる製品差別化で一定の価格設定力を持つ市場形態は何？",
+    "answer": "独占的競争",
+    "panelAnswer": "どくせんてききょうそう",
+    "answerAliases": [],
+    "explanation": "エドワード・チェンバリンらが提唱した概念で、短期では超過利潤を得られても新規参入により長期にはゼロに収束します。",
+    "sourceTag": "市場構造"
+  },
+  {
+    "id": 196,
+    "category": "micro_theory",
+    "difficulty": 1,
+    "question": "同業の複数企業が互いに独立性を保ったまま、販売価格や生産量、販路などについて協定を結んで競争を制限する企業連合を何という？",
+    "answer": "カルテル",
+    "panelAnswer": "カルテル",
+    "answerAliases": [
+      "価格協定"
+    ],
+    "explanation": "日本では独占禁止法で「不当な取引制限」として原則禁止されており、違反企業には課徴金などが科されます。",
+    "sourceTag": "企業結合"
+  },
+  {
+    "id": 197,
+    "category": "micro_theory",
+    "difficulty": 2,
+    "question": "かつてアメリカのロックフェラーが石油業界で行ったように、同業の複数企業が合併や買収によって単一の企業体となり市場支配を図る結合形態を何という？",
+    "answer": "トラスト",
+    "panelAnswer": "トラスト",
+    "answerAliases": [
+      "企業合同"
+    ],
+    "explanation": "日本語では「企業合同」と訳され、各社が独立性を失って一体化するため独占禁止法の規制対象となります。",
+    "sourceTag": "企業結合"
+  },
+  {
+    "id": 198,
+    "category": "micro_theory",
+    "difficulty": 2,
+    "question": "戦前の日本の財閥のように、頂点の持株会社が株式の保有を通じて金融や製造など異業種を含む多数の企業を資本支配する結合形態を何という？",
+    "answer": "コンツェルン",
+    "panelAnswer": "コンツェルン",
+    "answerAliases": [
+      "企業集団"
+    ],
+    "explanation": "「企業集団」とも訳され、異業種にわたる多角的な支配網を築く点が同業種中心のカルテルやトラストと異なります。",
+    "sourceTag": "企業結合"
+  },
+  {
+    "id": 199,
+    "category": "micro_theory",
+    "difficulty": 2,
+    "question": "電力・ガス・水道などのように巨大な固定設備が必要なため、複数社で競争するより1社が単独で供給する方が平均費用を低く抑えられる状態を何という？",
+    "answer": "自然独占",
+    "panelAnswer": "しぜんどくせん",
+    "answerAliases": [],
+    "explanation": "規模の経済が極めて大きく働く産業で生じるため、政府が地域ごとの供給を認めた上で料金規制を行うのが一般的です。",
+    "sourceTag": "市場構造"
+  },
+  {
+    "id": 200,
+    "category": "micro_theory",
+    "difficulty": 2,
+    "question": "映画館の学生割引や鉄道のオフピーク料金のように、同じ財やサービスを顧客の属性や購入条件に応じて異なる値段で販売する戦略を何という？",
+    "answer": "価格差別",
+    "panelAnswer": "かかくさべつ",
+    "answerAliases": [],
+    "explanation": "需要の価格弾力性が低い客には高く、高い客には安く売ることで企業がより多くの余剰を利潤として獲得する手法です。",
+    "sourceTag": "企業行動"
+  }
+]

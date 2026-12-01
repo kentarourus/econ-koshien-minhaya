@@ -1,0 +1,499 @@
+[
+  {
+    "id": 721,
+    "category": "global_esg_current",
+    "difficulty": 1,
+    "question": "東京・ロンドン・ニューヨークなどの拠点を結び、原則として平日24時間にわたり異なる国の通貨同士が売買されるネットワーク上の市場を何というでしょう？",
+    "answer": "外国為替市場",
+    "panelAnswer": "がいこくかわせしじょう",
+    "answerAliases": [
+      "FX市場"
+    ],
+    "explanation": "証券取引所のような特定の建物を持たず、銀行間の電子取引ネットワークを中心に24時間途切れることなく通貨が交換・売買される市場です。",
+    "sourceTag": "為替"
+  },
+  {
+    "id": 722,
+    "category": "global_esg_current",
+    "difficulty": 1,
+    "question": "輸入物価の押し下げ要因となる一方、輸出企業の円建て収益には逆風となりやすく、1ドル150円から130円のように円の対外価値が上がる現象を何というでしょう？",
+    "answer": "円高",
+    "panelAnswer": "えんだか",
+    "answerAliases": [],
+    "explanation": "外国通貨に対して円の価値が相対的に高まった状態です。1ドル150円が130円になると、より少ない円で同じ1ドルを買えるようになります。",
+    "sourceTag": "為替"
+  },
+  {
+    "id": 723,
+    "category": "global_esg_current",
+    "difficulty": 1,
+    "question": "訪日外国人客の増加や輸出企業の円建て収益の押し上げ要因となりやすく、1ドル130円から150円のように円の対外価値が下がる現象を何というでしょう？",
+    "answer": "円安",
+    "panelAnswer": "えんやす",
+    "answerAliases": [],
+    "explanation": "外国通貨に対して円の価値が相対的に下がった状態です。輸入品や海外旅行の円建て費用は上がる一方、輸出産業には追い風になりやすい側面があります。",
+    "sourceTag": "為替"
+  },
+  {
+    "id": 724,
+    "category": "global_esg_current",
+    "difficulty": 1,
+    "question": "主要先進国では1973年頃から定着し、日本でも同年2月に移行した、為替市場の需要と供給によって通貨の交換比率が日々決まる仕組みを何というでしょう？",
+    "answer": "変動相場制",
+    "panelAnswer": "へんどうそうばせい",
+    "answerAliases": [
+      "フロート制"
+    ],
+    "explanation": "政府が交換比率を固定せず市場の需給に委ねる制度です。スミソニアン体制の崩壊を受け、1973年に日本を含む主要国が本格的に移行しました。",
+    "sourceTag": "国際通貨"
+  },
+  {
+    "id": 725,
+    "category": "global_esg_current",
+    "difficulty": 1,
+    "question": "戦後のブレトン・ウッズ体制下で1ドル360円が維持された例のように、特定の外貨や金に対して自国通貨の交換比率を一定に保つ制度を何というでしょう？",
+    "answer": "固定相場制",
+    "panelAnswer": "こていそうばせい",
+    "answerAliases": [],
+    "explanation": "通貨の交換レートを一定値や狭い範囲に維持する制度です。貿易や投資の予測可能性が高まる一方、金融政策の自由度が制約されやすい特徴があります。",
+    "sourceTag": "国際通貨"
+  },
+  {
+    "id": 726,
+    "category": "global_esg_current",
+    "difficulty": 1,
+    "question": "急激な相場変動を抑えるため、日本では財務大臣の判断と指示に基づき日本銀行が代理人として外国為替市場で通貨を売買する政策行動を一般に何というでしょう？",
+    "answer": "為替介入",
+    "panelAnswer": "かわせかいにゅう",
+    "answerAliases": [
+      "外国為替平衡操作"
+    ],
+    "explanation": "正式には外国為替平衡操作と呼ばれ、財務省が所管する外為特会の資金を用いて実施されます。急激な円安局面ではドル売り・円買いなどが行われます。",
+    "sourceTag": "為替政策"
+  },
+  {
+    "id": 727,
+    "category": "global_esg_current",
+    "difficulty": 3,
+    "question": "日本円のような低金利通貨で資金を借り入れ、金利の高い外国通貨や海外資産で運用することで金利差収益を狙う国際金融取引を何というでしょう？",
+    "answer": "キャリートレード",
+    "panelAnswer": "キャリートレード",
+    "answerAliases": [
+      "円キャリー取引"
+    ],
+    "explanation": "低金利通貨を調達コストに高金利通貨の利息や運用益を得る手法です。相場急変時には一斉に返済・巻き戻しが起き、為替が大きく動く要因になります。",
+    "sourceTag": "国際金融"
+  },
+  {
+    "id": 728,
+    "category": "global_esg_current",
+    "difficulty": 2,
+    "question": "FX取引などでポジションを翌営業日以降へ持ち越した際、2国間の金利差調整分として日々受け取りまたは支払いが発生する金額を何というでしょう？",
+    "answer": "スワップポイント",
+    "panelAnswer": "スワップポイント",
+    "answerAliases": [],
+    "explanation": "低金利通貨を売って高金利通貨を買うと金利差を受け取れますが、逆の取引や金利差が逆転した場合には日々支払いが発生する仕組みです。",
+    "sourceTag": "為替・FX"
+  },
+  {
+    "id": 729,
+    "category": "global_esg_current",
+    "difficulty": 2,
+    "question": "輸出入企業が将来の外貨建て代金の受け払いに適用する換算レートをあらかじめ銀行と約定し、相場の変動リスクを回避する実務手法を何というでしょう？",
+    "answer": "為替予約",
+    "panelAnswer": "かわせよやく",
+    "answerAliases": [],
+    "explanation": "将来の一定期日に特定のレートで外貨を売買する契約を事前に結ぶことで、取引時点と決済時点の為替変動による損失リスクを確定・回避できます。",
+    "sourceTag": "貿易実務"
+  },
+  {
+    "id": 730,
+    "category": "global_esg_current",
+    "difficulty": 3,
+    "question": "財務省が所管し、政府短期証券の一種を発行して調達した資金などを用いて為替介入や外貨準備の保有・運用を管理している国の特別会計を、略称4文字で何というでしょう？",
+    "answer": "外為特会",
+    "panelAnswer": "がいためとっかい",
+    "answerAliases": [
+      "外国為替資金特別会計"
+    ],
+    "explanation": "正式名称は外国為替資金特別会計です。外国為替資金証券（FB）で調達した資金や外貨資産を管理し、日本の為替介入における資金面の土台を担います。",
+    "sourceTag": "国際金融"
+  },
+  {
+    "id": 731,
+    "category": "global_esg_current",
+    "difficulty": 2,
+    "question": "日本の銀行が顧客向け外貨売買の基準として原則毎営業日の午前9時55分頃の市場実勢をもとに決定し、TTSとTTBの基準となるレートをアルファベット3文字で何というでしょう？",
+    "answer": "TTM（仲値）",
+    "panelAnswer": "TTM",
+    "answerAliases": [
+      "仲値"
+    ],
+    "explanation": "Telegraphic Transfer Middle rateの略で、日本語では仲値といいます。銀行が顧客と外貨を取引する際の中心レートとして使われます。",
+    "sourceTag": "為替実務"
+  },
+  {
+    "id": 732,
+    "category": "global_esg_current",
+    "difficulty": 2,
+    "question": "日本の銀行が顧客に対して外貨を「売る」際、すなわち顧客が円を支払ってドルなどの外貨を購入する場面で適用される為替レートをアルファベット3文字で何というでしょう？",
+    "answer": "TTS（対顧客電信売相場）",
+    "panelAnswer": "TTS",
+    "answerAliases": [
+      "対顧客電信売相場"
+    ],
+    "explanation": "Telegraphic Transfer Selling rateの略で、日本語では対顧客電信売相場といいます。通常は仲値に銀行の手数料を上乗せした水準です。",
+    "sourceTag": "為替実務"
+  },
+  {
+    "id": 733,
+    "category": "global_esg_current",
+    "difficulty": 2,
+    "question": "日本の銀行が顧客から外貨を「買う」際、すなわち顧客が外貨を売却して円を受け取る場面で適用され、通常は仲値より低く設定される為替レートをアルファベット3文字で何というでしょう？",
+    "answer": "TTB（対顧客電信買相場）",
+    "panelAnswer": "TTB",
+    "answerAliases": [
+      "対顧客電信買相場"
+    ],
+    "explanation": "Telegraphic Transfer Buying rateの略で、日本語では対顧客電信買相場といいます。仲値から銀行の手数料を差し引いた水準に設定されます。",
+    "sourceTag": "為替実務"
+  },
+  {
+    "id": 734,
+    "category": "global_esg_current",
+    "difficulty": 1,
+    "question": "1970〜80年代の日米間における繊維・鉄鋼・自動車・半導体を巡る対立のように、輸出入の不均衡などから二国間に生じる通商上の緊張や対立を何というでしょう？",
+    "answer": "貿易摩擦",
+    "panelAnswer": "ぼうえきまさつ",
+    "answerAliases": [],
+    "explanation": "特定の産業で輸出が急増したり大幅な貿易不均衡が続いたりすることで生じる経済対立です。自主規制や制裁関税などの政治問題に発展することがあります。",
+    "sourceTag": "国際貿易"
+  },
+  {
+    "id": 735,
+    "category": "global_esg_current",
+    "difficulty": 1,
+    "question": "リカードの比較優位説などを理論的根拠に、輸入数量制限や高関税といった人為的な障壁を設けず国境を越えて商品を売買する貿易のあり方を何というでしょう？",
+    "answer": "自由貿易",
+    "panelAnswer": "じゆうぼうえき",
+    "answerAliases": [],
+    "explanation": "各国が得意分野の生産に特化して交易することで経済全体の効率と利益が高まるとする考え方です。WTOなどの国際枠組みが推進の基本としています。",
+    "sourceTag": "国際貿易"
+  },
+  {
+    "id": 736,
+    "category": "global_esg_current",
+    "difficulty": 1,
+    "question": "リストの幼稚産業保護論などを背景に、高い関税や輸入数量制限を課して国内産業を外国企業との競争から守ろうとする通商政策を何というでしょう？",
+    "answer": "保護貿易",
+    "panelAnswer": "ほごぼうえき",
+    "answerAliases": [],
+    "explanation": "国内の雇用や重要産業を守る利点がある一方、輸入品の価格上昇や相手国の報復措置を招き、世界全体の貿易縮小につながるリスクも抱えています。",
+    "sourceTag": "国際貿易"
+  },
+  {
+    "id": 737,
+    "category": "global_esg_current",
+    "difficulty": 1,
+    "question": "国内産業の保護や国の財政収入の確保などを目的に、外国から輸入される貨物に対して国境通過時に課される税金を何というでしょう？",
+    "answer": "関税",
+    "panelAnswer": "かんぜい",
+    "answerAliases": [],
+    "explanation": "輸入品の価格に応じて課す従価税や、数量に応じて課す従量税などの方式があります。国内製品に対する外国製品の価格競争力を調整する役割を持ちます。",
+    "sourceTag": "国際貿易"
+  },
+  {
+    "id": 738,
+    "category": "global_esg_current",
+    "difficulty": 1,
+    "question": "ウルグアイ・ラウンドの合意を受け1995年に発足し、スイスのジュネーブに本部を置いて自由貿易のルール監視や通商紛争の処理を担う国際機関は何でしょう？",
+    "answer": "WTO（世界貿易機関）",
+    "panelAnswer": "WTO",
+    "answerAliases": [
+      "世界貿易機関"
+    ],
+    "explanation": "1947年締結のGATTを発展解消して設立されました。モノの貿易だけでなくサービスや知的財産権も扱い、加盟国間の紛争を裁定する機能を備えています。",
+    "sourceTag": "国際機関"
+  },
+  {
+    "id": 739,
+    "category": "global_esg_current",
+    "difficulty": 2,
+    "question": "第二次世界大戦後の1947年に締結され、「自由・無差別・多角」を基本原則として1995年のWTO発足まで国際通商の枠組みを支えた協定は何でしょう？",
+    "answer": "GATT（関税及び貿易に関する一般協定）",
+    "panelAnswer": "GATT",
+    "answerAliases": [
+      "関税及び貿易に関する一般協定"
+    ],
+    "explanation": "戦前のブロック経済への反省から23か国で締結されました。最恵国待遇と内国民待遇の原則のもと、8度にわたる多角的貿易交渉で関税引き下げを進めました。",
+    "sourceTag": "貿易史"
+  },
+  {
+    "id": 740,
+    "category": "global_esg_current",
+    "difficulty": 1,
+    "question": "特定の国や地域の間で物品の関税やサービス貿易の障壁を撤廃・削減することを主目的とし、より広範なEPAと区別して結ばれる協定をアルファベット3文字で何というでしょう？",
+    "answer": "FTA（自由貿易協定）",
+    "panelAnswer": "FTA",
+    "answerAliases": [
+      "自由貿易協定"
+    ],
+    "explanation": "Free Trade Agreementの略で、日本語では自由貿易協定といいます。二国間や地域内の貿易障壁を取り除くことで加盟国間の交易を活性化させます。",
+    "sourceTag": "通商協定"
+  },
+  {
+    "id": 741,
+    "category": "global_esg_current",
+    "difficulty": 1,
+    "question": "関税の撤廃や削減にとどまらず、投資ルールの整備や知的財産の保護、人の移動の円滑化など幅広い分野を含む通商協定を、アルファベット3文字で何というでしょう？",
+    "answer": "EPA（経済連携協定）",
+    "panelAnswer": "EPA",
+    "answerAliases": [
+      "経済連携協定"
+    ],
+    "explanation": "Economic Partnership Agreementの略で、日本語では経済連携協定といいます。日本はFTAより包括的な枠組みとして締結を重視してきました。",
+    "sourceTag": "通商協定"
+  },
+  {
+    "id": 742,
+    "category": "global_esg_current",
+    "difficulty": 1,
+    "question": "2017年の米国離脱後に日本など11か国で発効し、のちに英国も新規加盟を果たしたアジア太平洋地域中心の高度な経済連携協定を、アルファベット3文字で何というでしょう？",
+    "answer": "TPP（環太平洋パートナーシップ協定）",
+    "panelAnswer": "TPP",
+    "answerAliases": [
+      "CPTPP"
+    ],
+    "explanation": "米国離脱後の11か国による枠組みはCPTPPとも呼ばれます。高い水準の関税撤廃に加え、電子商取引や国有企業規律などの現代的な貿易ルールを定めています。",
+    "sourceTag": "通商協定"
+  },
+  {
+    "id": 743,
+    "category": "global_esg_current",
+    "difficulty": 2,
+    "question": "ASEAN10か国と日中韓・豪州・ニュージーランドの計15か国が参加し、2022年1月に発効した世界最大級の自由貿易圏協定を、アルファベット4文字で何というでしょう？",
+    "answer": "RCEP（地域的な包括的経済連携協定）",
+    "panelAnswer": "RCEP",
+    "answerAliases": [
+      "アールセップ"
+    ],
+    "explanation": "世界のGDPや人口、貿易総額の約3割を占める広域経済連携協定です。日本にとっては中国および韓国と初めて結んだ経済連携協定となりました。",
+    "sourceTag": "通商協定"
+  },
+  {
+    "id": 744,
+    "category": "global_esg_current",
+    "difficulty": 1,
+    "question": "1944年のブレトン・ウッズ会議の合意に基づき設立され、ワシントンD.C.に本部を置いて為替相場の安定や国際収支が悪化した国への短期融資を担う国際機関は何でしょう？",
+    "answer": "IMF（国際通貨基金）",
+    "panelAnswer": "IMF",
+    "answerAliases": [
+      "国際通貨基金"
+    ],
+    "explanation": "加盟国の出資金を財源に、通貨危機や外貨不足に陥った国へ融資を行い世界経済の安定を図ります。支援の際には構造改革などの融資条件を課すこともあります。",
+    "sourceTag": "国際金融機関"
+  },
+  {
+    "id": 745,
+    "category": "global_esg_current",
+    "difficulty": 1,
+    "question": "ブレトン・ウッズ会議でIMFとともに創設が決まり、発展途上国のインフラ整備や貧困削減に向けて長期の融資や技術支援を行うワシントンD.C.本部の機関は何でしょう？",
+    "answer": "世界銀行",
+    "panelAnswer": "せかいぎんこう",
+    "answerAliases": [
+      "IBRD",
+      "世銀"
+    ],
+    "explanation": "中核となる国際復興開発銀行（IBRD）や国際開発協会（IDA）などからなる機関群です。短期の通貨安定を担うIMFに対し、長期の開発支援を担います。",
+    "sourceTag": "国際金融機関"
+  },
+  {
+    "id": 746,
+    "category": "global_esg_current",
+    "difficulty": 2,
+    "question": "1966年に設立されてフィリピンのマニラに本部を置き、初代から歴代の総裁を日本人が務めてきたアジア太平洋地域の開発金融機関は何でしょう？",
+    "answer": "ADB（アジア開発銀行）",
+    "panelAnswer": "ADB",
+    "answerAliases": [
+      "アジア開発銀行"
+    ],
+    "explanation": "日本と米国が筆頭出資国となり、アジア太平洋地域の新興国・途上国の貧困削減やインフラ整備を支援する地域開発銀行です。初代総裁は渡辺武氏が務めました。",
+    "sourceTag": "国際金融機関"
+  },
+  {
+    "id": 747,
+    "category": "global_esg_current",
+    "difficulty": 2,
+    "question": "中国が設立を主導して2016年1月に開業し、北京に本部を置いてアジア等の社会基盤整備を支援する、日本や米国は非加盟の国際金融機関は何でしょう？",
+    "answer": "AIIB（アジアインフラ投資銀行）",
+    "panelAnswer": "AIIB",
+    "answerAliases": [
+      "アジアインフラ投資銀行"
+    ],
+    "explanation": "中国の「一帯一路」構想とも関連が深い多国間の開発金融機関です。欧州の主要国を含む多くの国が加盟した一方、日本や米国はガバナンス面の懸念から不参加です。",
+    "sourceTag": "国際金融機関"
+  },
+  {
+    "id": 748,
+    "category": "global_esg_current",
+    "difficulty": 2,
+    "question": "1930年に設立され、スイスのバーゼルに本部を置いて各国中央銀行間の決済や政策協調の場を提供することから「中央銀行の中央銀行」と呼ばれる国際機関は何でしょう？",
+    "answer": "BIS（国際決済銀行）",
+    "panelAnswer": "BIS",
+    "answerAliases": [
+      "国際決済銀行"
+    ],
+    "explanation": "第一次世界大戦後のドイツ賠償金決済のために設立され、現在は各国の中央銀行が出資・加盟する国際金融協力の拠点となっています。",
+    "sourceTag": "国際金融機関"
+  },
+  {
+    "id": 749,
+    "category": "global_esg_current",
+    "difficulty": 2,
+    "question": "国際決済銀行に置かれた委員会が策定し、国際業務を行う銀行に対してリスク・アセットの8％以上の自己資本を保つよう求める国際統一の金融規制は何でしょう？",
+    "answer": "BIS規制（自己資本比率規制）",
+    "panelAnswer": "BISきせい",
+    "answerAliases": [
+      "バーゼル規制"
+    ],
+    "explanation": "銀行の経営健全性を保ち国際金融危機を防ぐためのバーゼル合意に基づく基準です。海外拠点を持たない国内基準行には4％以上の基準が適用されます。",
+    "sourceTag": "国際金融規制"
+  },
+  {
+    "id": 750,
+    "category": "global_esg_current",
+    "difficulty": 1,
+    "question": "1961年に発足してパリに本部を置き、日本は1964年に加盟した、国際学力調査PISAの実施や「先進国クラブ」の異名でも知られる国際機関は何でしょう？",
+    "answer": "OECD（経済協力開発機構）",
+    "panelAnswer": "OECD",
+    "answerAliases": [
+      "経済協力開発機構"
+    ],
+    "explanation": "経済成長や貿易拡大、途上国支援を目的に加盟国の経済政策を分析・提言する国際機関です。日本の加盟は東京五輪・IMF8条国移行と並ぶ国際復帰の象徴でした。",
+    "sourceTag": "国際機関"
+  },
+  {
+    "id": 751,
+    "category": "global_esg_current",
+    "difficulty": 2,
+    "question": "1973年に設立されてベルギーに本部を置き、世界中の銀行間の国際送金メッセージを取り次ぐ決済通信ネットワークを運営する機関は何でしょう？",
+    "answer": "SWIFT（国際銀行間通信協会）",
+    "panelAnswer": "SWIFT",
+    "answerAliases": [
+      "国際銀行間通信協会"
+    ],
+    "explanation": "金融機関ごとに固有の識別コードを割り当て、安全で標準化された国際送金電文を仲介します。経済制裁の手段として特定国の銀行が排除されることもあります。",
+    "sourceTag": "国際決済"
+  },
+  {
+    "id": 752,
+    "category": "global_esg_current",
+    "difficulty": 3,
+    "question": "1969年にIMFが創設し、現在は米ドル・ユーロ・人民元・日本円・英ポンドの5通貨の加重平均で価値が決まる国際準備資産をアルファベット3文字で何というでしょう？",
+    "answer": "SDR（特別引出権）",
+    "panelAnswer": "SDR",
+    "answerAliases": [
+      "特別引出権"
+    ],
+    "explanation": "Special Drawing Rightsの略称で、IMFが加盟国の出資割当額に応じて配分する補完的な外貨準備資産です。2016年に人民元が構成通貨に加わりました。",
+    "sourceTag": "国際通貨"
+  },
+  {
+    "id": 753,
+    "category": "global_esg_current",
+    "difficulty": 1,
+    "question": "日本・米国・英国・フランス・ドイツ・イタリア・カナダの7か国が参加し、毎年首脳会議や財務大臣・中央銀行総裁会議を開く国際的な枠組みを、2文字で何というでしょう？",
+    "answer": "G7（主要7カ国）",
+    "panelAnswer": "G7",
+    "answerAliases": [
+      "主要7カ国首脳会議"
+    ],
+    "explanation": "自由や民主主義などの基本的価値観を共有する主要先進7か国による協議の枠組みです。欧州連合（EU）の代表も首脳会議などに出席しています。",
+    "sourceTag": "国際経済枠組"
+  },
+  {
+    "id": 754,
+    "category": "global_esg_current",
+    "difficulty": 1,
+    "question": "G7に中国やインドなどの新興国、さらに欧州連合やアフリカ連合も加わり、リーマン・ショック後の2008年から首脳会議が開かれている国際会議の枠組みは何でしょう？",
+    "answer": "G20",
+    "panelAnswer": "G20",
+    "answerAliases": [
+      "主要20カ国地域"
+    ],
+    "explanation": "世界のGDPの約8割を占める主要国・地域が参加し、金融規制や気候変動など地球規模の経済課題を議論します。2023年にアフリカ連合が正式メンバーに加わりました。",
+    "sourceTag": "国際経済枠組"
+  },
+  {
+    "id": 755,
+    "category": "global_esg_current",
+    "difficulty": 1,
+    "question": "ブラジル・ロシア・インド・中国に南アフリカが加わった5か国の頭文字に由来し、2024年以降エジプトやイランなども参加して拡大した新興国グループは何でしょう？",
+    "answer": "BRICS",
+    "panelAnswer": "BRICS",
+    "answerAliases": [],
+    "explanation": "急速な経済成長を遂げる新興国の連携枠組みで、新開発銀行（NDB）の設立などを通じ先進国主導の国際秩序に対する発言力を高めています。",
+    "sourceTag": "新興国"
+  },
+  {
+    "id": 756,
+    "category": "global_esg_current",
+    "difficulty": 1,
+    "question": "1960年にバグダッドで設立され、現在はウィーンに本部を置いて、サウジアラビアなどの主要産油国が原油の生産量調整を行う国際組織は何でしょう？",
+    "answer": "OPEC（石油輸出国機構）",
+    "panelAnswer": "OPEC",
+    "answerAliases": [
+      "石油輸出国機構"
+    ],
+    "explanation": "加盟国の生産枠調整を通じて国際原油価格の安定と産油国の利益確保を図る組織です。近年はロシアなど非加盟産油国を含む「OPECプラス」で協調減産も行います。",
+    "sourceTag": "資源経済"
+  },
+  {
+    "id": 757,
+    "category": "global_esg_current",
+    "difficulty": 2,
+    "question": "中国の中央銀行が開発を進め、2022年の北京冬季五輪の会場などでも実証実験が行われた、主要国に先駆けて普及が図られている同国の法定デジタル通貨は何でしょう？",
+    "answer": "デジタル人民元",
+    "panelAnswer": "でじたるじんみんげん",
+    "answerAliases": [
+      "eCNY"
+    ],
+    "explanation": "中央銀行が直接発行・管理するCBDCの先行事例として注目される電子通貨（e-CNY）です。現金と同等の法的効力を持ち、専用アプリなどを通じて決済できます。",
+    "sourceTag": "国際CBDC"
+  },
+  {
+    "id": 758,
+    "category": "global_esg_current",
+    "difficulty": 1,
+    "question": "1985年9月に米国の貿易赤字是正を目的にG5の蔵相・中央銀行総裁がニューヨークのホテルでドル安への協調介入を決め、その後の急激な円高を招いた合意は何でしょう？",
+    "answer": "プラザ合意",
+    "panelAnswer": "ぷらざごうい",
+    "answerAliases": [],
+    "explanation": "この合意を機に1ドル240円台から急激な円高が進み、日本の輸出産業が打撃を受けた一方、金融緩和の長期化がバブル景気発生の一因になったとされます。",
+    "sourceTag": "国際通貨史"
+  },
+  {
+    "id": 759,
+    "category": "global_esg_current",
+    "difficulty": 2,
+    "question": "ニクソン・ショック後の1971年12月にワシントンで締結され、日本の固定相場を1ドル360円から308円へと切り上げた多国間通貨調整は何でしょう？",
+    "answer": "スミソニアン協定",
+    "panelAnswer": "すみそにあんきょうてい",
+    "answerAliases": [],
+    "explanation": "金とドルの交換停止後に固定相場制の維持を目指して結ばれ、金の価格引き上げと主要通貨の対ドル切り上げを決めましたが、約1年余りで崩壊し変動相場制へ移行しました。",
+    "sourceTag": "国際通貨史"
+  },
+  {
+    "id": 760,
+    "category": "global_esg_current",
+    "difficulty": 1,
+    "question": "1973年の第4次中東戦争と1979年のイラン革命をそれぞれ契機として原油価格が急騰し、日本でも狂乱物価や高度経済成長の終焉を招いた危機を何というでしょう？",
+    "answer": "オイルショック",
+    "panelAnswer": "オイルショック",
+    "answerAliases": [
+      "石油危機"
+    ],
+    "explanation": "中東情勢の緊迫に伴う原油供給制限や価格高騰が世界経済を直撃した出来事です。日本はこれを機に省エネルギー技術の開発や産業構造の転換を急速に進めました。",
+    "sourceTag": "経済史"
+  }
+]

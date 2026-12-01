@@ -1,0 +1,496 @@
+[
+  {
+    "id": 321,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "江戸時代の米相場に起源を持ち、始値・終値・高値・安値の4本値を1本の太い実体と上下のヒゲで表す日本発祥のチャートは何？",
+    "answer": "ローソク足",
+    "panelAnswer": "ろうそくあし",
+    "answerAliases": [
+      "キャンドルチャート"
+    ],
+    "explanation": "実体の色や上下のヒゲの長さから、一定期間内の買い圧力と売り圧力の強弱を視覚的に一目で読み取ることができます。",
+    "sourceTag": "NTAAテクニカル分析"
+  },
+  {
+    "id": 322,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "ローソク足チャートにおいて、取引期間の終値が始値より高く引けた場合に描かれ、日本の株式チャートでは赤や白抜きで表されることが多い足は何？",
+    "answer": "陽線",
+    "panelAnswer": "ようせん",
+    "answerAliases": [],
+    "explanation": "買い勢力が売り勢力を上回って取引を終えたことを示し、実体が長いほど上昇の勢いが強いと判断されます。",
+    "sourceTag": "NTAAテクニカル分析"
+  },
+  {
+    "id": 323,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "ローソク足チャートにおいて、終値が始値より安く引けた場合に描かれ、日本の株式チャートでは青や黒塗りで表されることが多い足は何？",
+    "answer": "陰線",
+    "panelAnswer": "いんせん",
+    "answerAliases": [],
+    "explanation": "売り勢力が買い勢力を上回って取引を終えたことを示し、大陰線が現れると下落圧力の強まりを示唆します。",
+    "sourceTag": "NTAAテクニカル分析"
+  },
+  {
+    "id": 324,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "株式や為替の一定期間における「4本値」のひとつで、その取引期間が始まって最初に売買が成立した価格を何という？",
+    "answer": "始値",
+    "panelAnswer": "はじめね",
+    "answerAliases": [
+      "寄付値"
+    ],
+    "explanation": "1日の取引では前場の最初（寄り付き）に板寄せ方式で決まる価格を指し、ローソク足の実体の基準となります。",
+    "sourceTag": "テクニカル基礎"
+  },
+  {
+    "id": 325,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "株式市場の「4本値」のうち、一定期間の取引で最後に売買が成立した価格であり、移動平均線や前日比の算出基準にも使われるのは何？",
+    "answer": "終値",
+    "panelAnswer": "おわりね",
+    "answerAliases": [
+      "引け値"
+    ],
+    "explanation": "日足ではその日の最終売買価格（大引けの価格）にあたり、多くのテクニカル指標で最も重視される基準値です。",
+    "sourceTag": "テクニカル基礎"
+  },
+  {
+    "id": 326,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "過去5日や25日など一定期間の終値の平均値を日ごとに計算して線で結び、価格のトレンドや向きを捉える代表的なチャート指標は何？",
+    "answer": "移動平均線",
+    "panelAnswer": "いどうへいきんせん",
+    "answerAliases": [
+      "MA線"
+    ],
+    "explanation": "日々の細かな値動きを平滑化して大きな流れを把握でき、単純移動平均（SMA）や指数平滑移動平均（EMA）などがあります。",
+    "sourceTag": "NTAAテクニカル分析"
+  },
+  {
+    "id": 327,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "チャート分析で、短期の移動平均線が長期の移動平均線を下から上へと突き抜ける現象を指す、上昇トレンド転換の買いシグナルを何という？",
+    "answer": "ゴールデンクロス",
+    "panelAnswer": "ゴールデンクロス",
+    "answerAliases": [
+      "GC"
+    ],
+    "explanation": "直近の買い勢力が中長期のトレンドを上向きに変えたことを示し、長期線が上向きであると信頼度が高まります。",
+    "sourceTag": "NTAAテクニカル分析"
+  },
+  {
+    "id": 328,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "チャート分析で、短期の移動平均線が長期の移動平均線を上から下へと割り込む現象を指す、下落トレンド転換の売りシグナルを何という？",
+    "answer": "デッドクロス",
+    "panelAnswer": "デッドクロス",
+    "answerAliases": [
+      "DC"
+    ],
+    "explanation": "直近の相場が弱含み中長期的な下落局面に入った可能性を示しますが、ダマシも多いため出来高等と併用します。",
+    "sourceTag": "NTAAテクニカル分析"
+  },
+  {
+    "id": 329,
+    "category": "technical_corporate",
+    "difficulty": 2,
+    "question": "1980年代にアメリカの投資家が考案した、移動平均線の上下に標準偏差（σ）の帯を描き、価格が±2σ内に約95.4％収まる性質を使う指標は何？",
+    "answer": "ボリンジャーバンド",
+    "panelAnswer": "ボリンジャーバンド",
+    "answerAliases": [],
+    "explanation": "統計学の標準偏差を用いて価格の振れ幅を測り、帯が狭まるスクイーズから広がるエクスパンションで勢いを見ます。",
+    "sourceTag": "NTAAテクニカル分析"
+  },
+  {
+    "id": 330,
+    "category": "technical_corporate",
+    "difficulty": 2,
+    "question": "1979年にジェラルド・アペルが発表し、標準では12日と26日の指数平滑移動平均の差と9日のシグナル線で売買を判断する指標は何？",
+    "answer": "MACD",
+    "panelAnswer": "MACD",
+    "answerAliases": [
+      "マックディー"
+    ],
+    "explanation": "正式には移動平均収束拡散手法といい、2本の線の交差やヒストグラムでトレンドの方向性と転換点を捉えます。",
+    "sourceTag": "NTAAテクニカル分析"
+  },
+  {
+    "id": 331,
+    "category": "technical_corporate",
+    "difficulty": 2,
+    "question": "1978年にJ・ウェルズ・ワイルダーが考案し、標準14日間の値上がり幅と値下がり幅から70％超を買われすぎ、30％未満を売られすぎと見る指標は何？",
+    "answer": "RSI",
+    "panelAnswer": "RSI",
+    "answerAliases": [
+      "相対力指数"
+    ],
+    "explanation": "0〜100％の範囲で推移する代表的なオシレーター系指標で、相場の過熱感を測り逆張りなどに活用されます。",
+    "sourceTag": "NTAAテクニカル分析"
+  },
+  {
+    "id": 332,
+    "category": "technical_corporate",
+    "difficulty": 2,
+    "question": "日本の株式評論家・細田悟一が1936年に原型を考案し、転換線・基準線・2本の先行スパン・遅行スパンと「雲」で構成される相場分析手法は何？",
+    "answer": "一目均衡表",
+    "panelAnswer": "いちもくきんこうひょう",
+    "answerAliases": [],
+    "explanation": "「時間は価格に優先する」という発想に基づき、9日・26日・52日の時間軸と抵抗帯の雲から相場の均衡を読み解きます。",
+    "sourceTag": "NTAAテクニカル分析"
+  },
+  {
+    "id": 333,
+    "category": "technical_corporate",
+    "difficulty": 3,
+    "question": "一目均衡表において、転換線の基準線上抜け、遅行スパンの株価上抜け、ローソク足の「雲」上抜けがすべて揃った強い買いシグナルを何という？",
+    "answer": "三役好転",
+    "panelAnswer": "さんやくこうてん",
+    "answerAliases": [],
+    "explanation": "3つの強気条件が同時に成立した状態を意味し、逆に3つすべてが下抜ける強い売りシグナルは「三役逆転」と呼ばれます。",
+    "sourceTag": "NTAAテクニカル分析"
+  },
+  {
+    "id": 334,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "証券取引所などで一定期間内に売買が成立した株式や先物の数量を指し、「株価に先行する」ともいわれて相場の人気や勢いを測る指標は何？",
+    "answer": "出来高",
+    "panelAnswer": "できだか",
+    "answerAliases": [
+      "売買高"
+    ],
+    "explanation": "取引が活発なほど数値が大きくなり、株価の上昇にこの指標の増加が伴っていればトレンドの信頼性が高いとされます。",
+    "sourceTag": "NTAAテクニカル分析"
+  },
+  {
+    "id": 335,
+    "category": "technical_corporate",
+    "difficulty": 2,
+    "question": "下落相場の安値圏でアルファベットの「W」字型に2度底を付け、間の高値であるネックラインを上抜けると完成する強気反転のチャートパターンは何？",
+    "answer": "ダブルボトム",
+    "panelAnswer": "ダブルボトム",
+    "answerAliases": [
+      "二番底"
+    ],
+    "explanation": "2度の下落が同じ水準で下げ止まったことを確認し、ネックライン突破で下落トレンドから上昇への転換を示唆します。",
+    "sourceTag": "NTAAテクニカル分析"
+  },
+  {
+    "id": 336,
+    "category": "technical_corporate",
+    "difficulty": 2,
+    "question": "上昇相場の高値圏でアルファベットの「M」字型に2度高値を付け、間の安値であるネックラインを下抜けると完成する弱気反転のチャートパターンは何？",
+    "answer": "ダブルトップ",
+    "panelAnswer": "ダブルトップ",
+    "answerAliases": [
+      "二番天井"
+    ],
+    "explanation": "高値を2度試しても更新できずに買い勢力が衰えたことを示し、ネックライン割れで本格的な下落局面入りを警戒します。",
+    "sourceTag": "NTAAテクニカル分析"
+  },
+  {
+    "id": 337,
+    "category": "technical_corporate",
+    "difficulty": 2,
+    "question": "仏像の並びに例えて名付けられ、中央が最も高い3つの山を形成した後にネックラインを下抜ける下落転換のチャートパターンは何？",
+    "answer": "三尊天井",
+    "panelAnswer": "さんぞんてんじょう",
+    "answerAliases": [
+      "ヘッドアンドショルダー"
+    ],
+    "explanation": "英語ではヘッド・アンド・ショルダーズと呼ばれ、左右の肩と中央の頭を作った後のネックライン割れが売りサインです。",
+    "sourceTag": "NTAAテクニカル分析"
+  },
+  {
+    "id": 338,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "過去の複数の安値同士を結んで引かれ、下落してきた株価がその水準で買い支えられて下げ止まりやすい目安となる直線を何という？",
+    "answer": "サポートライン",
+    "panelAnswer": "サポートライン",
+    "answerAliases": [
+      "下値支持線",
+      "支持線"
+    ],
+    "explanation": "日本語では下値支持線といい、この線を明確に下抜けると投資家心理が悪化してさらに下落が加速しやすくなります。",
+    "sourceTag": "NTAAテクニカル分析"
+  },
+  {
+    "id": 339,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "過去の複数の高値同士を結んで引かれ、上昇してきた株価が戻り売りなどに押されて跳ね返されやすい上値の目安となる直線を何という？",
+    "answer": "レジスタンスライン",
+    "panelAnswer": "レジスタンスライン",
+    "answerAliases": [
+      "上値抵抗線",
+      "抵抗線"
+    ],
+    "explanation": "日本語では上値抵抗線といい、この線を出来高を伴って上抜ける（ブレイクアウト）と強い上昇サインとなります。",
+    "sourceTag": "NTAAテクニカル分析"
+  },
+  {
+    "id": 340,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "相場が上昇・下降のどちらの方向に向かっているかを把握するため、チャート上の安値同士や高値同士を結んで引く斜めの直線を総称して何という？",
+    "answer": "トレンドライン",
+    "panelAnswer": "トレンドライン",
+    "answerAliases": [],
+    "explanation": "上昇相場では下値同士、下降相場では上値同士を結ぶのが基本で、線の角度で勢いを、線の突破で転換点を見極めます。",
+    "sourceTag": "NTAAテクニカル分析"
+  },
+  {
+    "id": 341,
+    "category": "technical_corporate",
+    "difficulty": 2,
+    "question": "前日の取引と翌日の取引が離れてチャート上に価格の空白地帯が生じた後、相場がその空白を解消するように元の水準へ戻る動きを何という？",
+    "answer": "窓埋め",
+    "panelAnswer": "まどうめ",
+    "answerAliases": [
+      "ギャップ埋め"
+    ],
+    "explanation": "ローソク足同士の間に空いた隙間を「窓（ギャップ）」と呼び、アノマリー的にこの隙間が再び埋められやすいとされます。",
+    "sourceTag": "NTAAテクニカル分析"
+  },
+  {
+    "id": 342,
+    "category": "technical_corporate",
+    "difficulty": 2,
+    "question": "移動平均線などのトレンド系に対し、RSIやストキャスティクスなど振り子のように一定範囲を往復して相場の買われすぎ・売られすぎを測る指標群を何という？",
+    "answer": "オシレーター系",
+    "panelAnswer": "おしれーたーけい",
+    "answerAliases": [
+      "オシレーター系指標"
+    ],
+    "explanation": "「振り子」を意味する英語に由来し、方向感の乏しいボックス相場で有効な一方、強いトレンド時は張り付きに注意が必要です。",
+    "sourceTag": "NTAAテクニカル分析"
+  },
+  {
+    "id": 343,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "相場が上昇トレンドにあるときは買い、下降トレンドにあるときは売るというように、現在の価格の流れに乗って売買する投資手法を何という？",
+    "answer": "順張り",
+    "panelAnswer": "じゅんばり",
+    "answerAliases": [],
+    "explanation": "トレンドフォローとも呼ばれ、大きな相場の波に乗って利益を伸ばしやすい反面、トレンドの転換点では高値掴みに注意します。",
+    "sourceTag": "売買手法"
+  },
+  {
+    "id": 344,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "相場の流れに逆らい、大きく下落して売られすぎた局面で反発を狙って買い、上昇して買われすぎた局面で天井を狙って売る投資手法を何という？",
+    "answer": "逆張り",
+    "panelAnswer": "ぎゃくばり",
+    "answerAliases": [],
+    "explanation": "レンジ相場やボリンジャーバンド・RSIなどの過熱感指標と相性が良い一方、強いトレンドに逆らうと損失が広がりやすいです。",
+    "sourceTag": "売買手法"
+  },
+  {
+    "id": 345,
+    "category": "technical_corporate",
+    "difficulty": 2,
+    "question": "全体としては上昇トレンドが続く相場において、利益確定売りなどで一時的に価格が下がったタイミングを狙って買いを入れる手法を何という？",
+    "answer": "押し目買い",
+    "panelAnswer": "おしめがい",
+    "answerAliases": [],
+    "explanation": "上昇の勢いを保ったまま割安な水準で買える順張りの基本戦略ですが、そのまま下落トレンドに転じるリスクの見極めが重要です。",
+    "sourceTag": "売買手法"
+  },
+  {
+    "id": 346,
+    "category": "technical_corporate",
+    "difficulty": 2,
+    "question": "全体としては下降トレンドが続く相場において、自律反発などで一時的に価格が持ち直したタイミングを狙って売りを入れる手法を何という？",
+    "answer": "戻り売り",
+    "panelAnswer": "もどりうり",
+    "answerAliases": [],
+    "explanation": "下落基調の中で高い水準から売り直せる順張りの手法であり、信用取引の空売りや保有株の売却判断で用いられます。",
+    "sourceTag": "売買手法"
+  },
+  {
+    "id": 347,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "保有する金融商品の価格が思惑と逆方向に動いた際、さらなる含み損の拡大を防ぐために損失を確定させて決済することを何という？",
+    "answer": "ロスカット",
+    "panelAnswer": "ロスカット",
+    "answerAliases": [
+      "損切り"
+    ],
+    "explanation": "あらかじめ撤退ラインを決めて実行するリスク管理の基本であり、FXや信用取引では証拠金維持率低下による強制執行もあります。",
+    "sourceTag": "リスク管理"
+  },
+  {
+    "id": 348,
+    "category": "technical_corporate",
+    "difficulty": 2,
+    "question": "保有している銘柄の価格が下落した場面でさらに買い増しを行い、1株あたりの平均取得単価を引き下げる売買手法を何という？",
+    "answer": "ナンピン",
+    "panelAnswer": "ナンピン",
+    "answerAliases": [
+      "難平",
+      "ナンピン買い"
+    ],
+    "explanation": "「難を平らにする」に由来し、株価が少し反発しただけで利益が出やすくなる一方、下落が続くと損失が急拡大する危険があります。",
+    "sourceTag": "売買手法"
+  },
+  {
+    "id": 349,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "企業の業績や経済指標ではなく、過去の価格推移を記したチャートや出来高のパターンから将来の相場動向を予測しようとする分析手法を何という？",
+    "answer": "テクニカル分析",
+    "panelAnswer": "てくにかるぶんせき",
+    "answerAliases": [],
+    "explanation": "市場参加者の心理が値動きに反映されるという考えに基づき、移動平均線やローソク足などを用いて売買タイミングを探ります。",
+    "sourceTag": "NTAAテクニカル分析"
+  },
+  {
+    "id": 350,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "チャートの値動きではなく、企業の財務諸表・業績見通しや金利・GDPなどの経済指標をもとに、本来の企業価値や割安性を測る分析手法を何という？",
+    "answer": "ファンダメンタルズ分析",
+    "panelAnswer": "ふぁんだめんたるず",
+    "answerAliases": [
+      "ファンダメンタル分析"
+    ],
+    "explanation": "中長期的な投資判断の軸として重視され、市場価格が企業の本質的価値より安ければ買い、高ければ売りと判断します。",
+    "sourceTag": "証券分析"
+  },
+  {
+    "id": 351,
+    "category": "technical_corporate",
+    "difficulty": 3,
+    "question": "1970年に米経済学者ユージン・ファーマが体系化し、市場の情報は即座に価格に織り込まれるため平均を上回り続けるのは困難とする仮説は何？",
+    "answer": "効率的市場仮説",
+    "panelAnswer": "こうりつてきしじょうかせつ",
+    "answerAliases": [],
+    "explanation": "織り込む情報の範囲に応じウィーク・セミストロング・ストロングの3型に分かれ、インデックス投資の理論的根拠となりました。",
+    "sourceTag": "ファイナンス理論"
+  },
+  {
+    "id": 352,
+    "category": "technical_corporate",
+    "difficulty": 2,
+    "question": "19世紀末に『ウォール・ストリート・ジャーナル』の創刊者の一人が提唱し、「平均はすべての事象を織り込む」など6つの基本原則から成る理論は何？",
+    "answer": "ダウ理論",
+    "panelAnswer": "だうりろん",
+    "answerAliases": [],
+    "explanation": "チャールズ・ダウが提唱し、トレンドの3分類や出来高の重視など、現代のあらゆるテクニカル分析の土台となっています。",
+    "sourceTag": "NTAAテクニカル分析"
+  },
+  {
+    "id": 353,
+    "category": "technical_corporate",
+    "difficulty": 3,
+    "question": "中世イタリアの数学者レオナルド・ダ・ピサが紹介した数列の比率から導かれる38.2％や61.8％などを目安に、相場の押し目や戻りの水準を測る手法は何？",
+    "answer": "フィボナッチ・リトレースメント",
+    "panelAnswer": "フィボナッチ",
+    "answerAliases": [
+      "フィボナッチリトレースメント"
+    ],
+    "explanation": "黄金比に由来する23.6％・38.2％・50.0％・61.8％などの水準で反発や反落が起きやすいという経験則を活用します。",
+    "sourceTag": "NTAAテクニカル分析"
+  },
+  {
+    "id": 354,
+    "category": "technical_corporate",
+    "difficulty": 3,
+    "question": "時間軸を省いた日本伝統の非時系列チャートのうち、逆方向に設定した転換幅以上動いたときのみ横線を引いて次の列へ折り返す折れ線チャートは何？",
+    "answer": "鉤足",
+    "panelAnswer": "かぎあし",
+    "answerAliases": [],
+    "explanation": "小さな値動きを切り捨てて1本の折れ線で描き、直前の高値（肩）や安値（腰）の更新からトレンド転換を読み取ります。",
+    "sourceTag": "NTAAテクニカル分析"
+  },
+  {
+    "id": 355,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "決算日など一定時点における企業の財務状態を示し、左側に「資産」、右側に「負債」と「純資産」を左右対称に並べて表す財務諸表は何？",
+    "answer": "貸借対照表",
+    "panelAnswer": "たいしゃくたいしょうひょう",
+    "answerAliases": [
+      "BS",
+      "バランスシート"
+    ],
+    "explanation": "資産の合計と負債・純資産の合計が必ず一致するためバランスシート（B/S）とも呼ばれ、資金の調達源泉と運用形態がわかります。",
+    "sourceTag": "財務諸表"
+  },
+  {
+    "id": 356,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "1年間など一定期間における企業の経営成績を示し、収益から費用を差し引いて売上総利益や営業利益など5段階の利益を表す財務諸表は何？",
+    "answer": "損益計算書",
+    "panelAnswer": "そんえきけいさんしょ",
+    "answerAliases": [
+      "PL"
+    ],
+    "explanation": "英語のProfit and Loss Statementの略でP/Lと呼ばれ、期間中に企業がどれだけ稼いだかを把握できます。",
+    "sourceTag": "財務諸表"
+  },
+  {
+    "id": 357,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "上場企業に作成が義務付けられる財務諸表のうち、一会計期間の現金の増減を「営業」「投資」「財務」の3活動に分けて示すものは何？",
+    "answer": "キャッシュ・フロー計算書",
+    "panelAnswer": "CFけいさんしょ",
+    "answerAliases": [
+      "キャッシュフロー計算書",
+      "CS"
+    ],
+    "explanation": "利益が出ていても資金ショートする「黒字倒産」を見抜くために重要で、営業活動による現金収支がプラスであることが基本です。",
+    "sourceTag": "財務諸表"
+  },
+  {
+    "id": 358,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "企業分析において基本となる貸借対照表・損益計算書・キャッシュ・フロー計算書の3つの書類をまとめて何という？",
+    "answer": "財務三表",
+    "panelAnswer": "ざいむさんぴょう",
+    "answerAliases": [],
+    "explanation": "企業の「財政状態」「経営成績」「資金繰り」を立体的に把握でき、これら3つは互いに数値が連動しています。",
+    "sourceTag": "会計基礎"
+  },
+  {
+    "id": 359,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "損益計算書において、売上高から商品の仕入原価や製造原価である売上原価を差し引いて最初に算出される利益を何という？",
+    "answer": "売上総利益",
+    "panelAnswer": "うりあげそうりえき",
+    "answerAliases": [
+      "粗利",
+      "粗利益"
+    ],
+    "explanation": "一般に「粗利（あらり）」とも呼ばれ、商品やサービスそのものが持つ基本的な収益力や付加価値の高さを示します。",
+    "sourceTag": "損益計算書"
+  },
+  {
+    "id": 360,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "損益計算書において、売上総利益から人件費や広告費などの販売費及び一般管理費を差し引いて算出される、企業の本業による稼ぎを表す利益は何？",
+    "answer": "営業利益",
+    "panelAnswer": "えいぎょうりえき",
+    "answerAliases": [],
+    "explanation": "受取利息や特別損益を含まない純粋な本業の成績を示し、売上高に対する割合は本業の収益性指標として重視されます。",
+    "sourceTag": "損益計算書"
+  }
+]

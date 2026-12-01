@@ -1,0 +1,487 @@
+[
+  {
+    "id": 81,
+    "category": "macro_indicators",
+    "difficulty": 1,
+    "question": "国の境界を基準に、国籍を問わず一定期間内に国内で新たに生み出された財やサービスの付加価値の総額を測る指標を、アルファベット3文字で何という？",
+    "answer": "GDP",
+    "panelAnswer": "GDP",
+    "answerAliases": [
+      "国内総生産"
+    ],
+    "explanation": "国内の経済活動の規模を測る最も代表的な指標で、内閣府が四半期ごとに1次速報と2次速報（改定値）を公表しています。",
+    "sourceTag": "国民経済計算"
+  },
+  {
+    "id": 82,
+    "category": "macro_indicators",
+    "difficulty": 1,
+    "question": "かつて日本でも経済規模の主要指標として用いられ、国境ではなく居住者の国籍を基準に国内外で生み出された付加価値の総額を示す指標をアルファベット3文字で何という？",
+    "answer": "GNP",
+    "panelAnswer": "GNP",
+    "answerAliases": [
+      "国民総生産"
+    ],
+    "explanation": "自国民や国内企業が国内外で生産した付加価値の合計です。国連の93SNA導入と日本の2000年の移行に伴い、統計上はGNIへ役割を譲りました。",
+    "sourceTag": "国民経済計算"
+  },
+  {
+    "id": 83,
+    "category": "macro_indicators",
+    "difficulty": 2,
+    "question": "国際基準の93SNAでGNPに代わって採用された概念であり、GDPに海外からの所得の純受取を加えて算出される所得指標を、アルファベット3文字で何という？",
+    "answer": "GNI",
+    "panelAnswer": "GNI",
+    "answerAliases": [
+      "国民総所得"
+    ],
+    "explanation": "GDP（国内総生産）に海外からの配当・利子など所得の純受取を加えた指標で、世界銀行が各国の所得水準を分類する際にも用いられます。",
+    "sourceTag": "国民経済計算"
+  },
+  {
+    "id": 84,
+    "category": "macro_indicators",
+    "difficulty": 1,
+    "question": "物価変動の影響を取り除き、基準年の価格を用いて算出することで、財やサービスの実際の生産量の増減を捉えるためのGDPを何という？",
+    "answer": "実質GDP",
+    "panelAnswer": "じっしつGDP",
+    "answerAliases": [
+      "実質国内総生産"
+    ],
+    "explanation": "価格の上下による見かけの増減を除き、モノやサービスの生産量の変化を測る指標です。一般に国の経済成長率はこの実質値の前年比・前期比で表します。",
+    "sourceTag": "国民経済計算"
+  },
+  {
+    "id": 85,
+    "category": "macro_indicators",
+    "difficulty": 1,
+    "question": "物価変動による調整を行わず、その年の市場価格でそのまま評価して合計することで、経済全体の金額ベースでの規模を示すGDPを何という？",
+    "answer": "名目GDP",
+    "panelAnswer": "めいもくGDP",
+    "answerAliases": [
+      "名目国内総生産"
+    ],
+    "explanation": "その時々の実際の取引価格で計算したGDPです。物価が上昇するインフレ下では実質値より大きくなる傾向があり、財政規模や税収との比較に用いられます。",
+    "sourceTag": "国民経済計算"
+  },
+  {
+    "id": 86,
+    "category": "macro_indicators",
+    "difficulty": 2,
+    "question": "名目GDPを実質GDPで割って100を掛けて算出され、輸入品を含まず国内で生み出された付加価値全体の価格動向を示す物価指数は何？",
+    "answer": "GDPデフレーター",
+    "panelAnswer": "GDPデフレーター",
+    "answerAliases": [],
+    "explanation": "CPIと異なり輸入財の価格が含まれないため、賃金上昇など国内要因による物価動向（ホームメイド・インフレ）を把握するのに適しています。",
+    "sourceTag": "物価指標"
+  },
+  {
+    "id": 87,
+    "category": "macro_indicators",
+    "difficulty": 3,
+    "question": "一国の労働力や資本設備を過去の平均的な水準で稼働させた場合に達成できるとされる、中長期的な供給能力を示すGDPの水準を何という？",
+    "answer": "潜在GDP",
+    "panelAnswer": "せんざいGDP",
+    "answerAliases": [],
+    "explanation": "インフレを加速させずに達成可能な経済の供給力を表す推計値です。資本投入量、労働投入量、全要素生産性（TFP）の3要素から算出されます。",
+    "sourceTag": "マクロ指標"
+  },
+  {
+    "id": 88,
+    "category": "macro_indicators",
+    "difficulty": 2,
+    "question": "「（実際のGDP − 潜在GDP）÷ 潜在GDP」の式で算出され、国全体の総需要と供給力の差をパーセントで表す指標を何という？",
+    "answer": "GDPギャップ",
+    "panelAnswer": "GDPギャップ",
+    "answerAliases": [
+      "需給ギャップ"
+    ],
+    "explanation": "マイナスなら需要不足（デフレ圧力）、プラスなら需要超過（インフレ圧力）を意味します。内閣府や日本銀行が景気や物価の見通し分析に重視する指標です。",
+    "sourceTag": "マクロ指標"
+  },
+  {
+    "id": 89,
+    "category": "macro_indicators",
+    "difficulty": 1,
+    "question": "一国の経済活動において、生産・分配・支出の3つの側面から計測した付加価値の総額が理論上すべて一致するという原則を何という？",
+    "answer": "三面等価の原則",
+    "panelAnswer": "さんめんとうかのげんそく",
+    "answerAliases": [],
+    "explanation": "生み出された付加価値（生産）は賃金や利潤として誰かの収入となり（分配）、消費や投資などに使われる（支出）ため、3側面の合計は一致します。",
+    "sourceTag": "国民経済計算"
+  },
+  {
+    "id": 90,
+    "category": "macro_indicators",
+    "difficulty": 1,
+    "question": "企業の売上高や産出額から原材料費など他企業から購入した中間投入額を差し引いて求められる、生産活動で新たに生み出された価値を何という？",
+    "answer": "付加価値",
+    "panelAnswer": "ふかかち",
+    "answerAliases": [],
+    "explanation": "パン屋が小麦粉を仕入れてパンを焼く際の差額のように、各生産段階で上乗せされた価値を指します。GDPはこの合計であり、二重計上を防ぎます。",
+    "sourceTag": "国民経済計算"
+  },
+  {
+    "id": 91,
+    "category": "macro_indicators",
+    "difficulty": 2,
+    "question": "国民経済計算において、雇用者報酬・財産所得・企業所得の3つを合計して算出される、一国全体が一定期間に獲得した純所得の総額を何という？",
+    "answer": "国民所得",
+    "panelAnswer": "こくみんしょとく",
+    "answerAliases": [],
+    "explanation": "英語でNIと略され、GNI（国民総所得）から固定資本減耗と純間接税を差し引いた要素費用表示の値に相当し、国全体の所得水準を測ります。",
+    "sourceTag": "国民経済計算"
+  },
+  {
+    "id": 92,
+    "category": "macro_indicators",
+    "difficulty": 1,
+    "question": "先行・一致・遅行の3つの系列に分類され、生産や雇用など多様な経済指標を統合して内閣府が毎月公表する、CIとDIの2種類の指標の総称は何？",
+    "answer": "景気動向指数",
+    "panelAnswer": "けいきどうこうしすう",
+    "answerAliases": [],
+    "explanation": "景気の現状把握や将来予測、転換点の判定に用いられる内閣府の月次統計です。複数の経済指標の動きを合成することで、景気全体の流れを捉えます。",
+    "sourceTag": "景気指標"
+  },
+  {
+    "id": 93,
+    "category": "macro_indicators",
+    "difficulty": 2,
+    "question": "内閣府の景気動向指数のうち、採用系列の変化率を合成して景気変動の大きさやテンポといった「量感」を測る指標をアルファベット2文字で何という？",
+    "answer": "CI（コンポジット・インデックス）",
+    "panelAnswer": "CI",
+    "answerAliases": [
+      "コンポジットインデックス"
+    ],
+    "explanation": "2008年4月分から景気判断の主軸がDIからこちらへ移行しました。基準年を100として指数化され、景気の上昇・下降の勢いを把握できます。",
+    "sourceTag": "景気指標"
+  },
+  {
+    "id": 94,
+    "category": "macro_indicators",
+    "difficulty": 2,
+    "question": "内閣府の景気動向指数のうち、採用系列の中で改善している指標の割合を算出し、50%を基準に景気の各部門への波及度合いを示す指標をアルファベット2文字で何という？",
+    "answer": "DI（ディフュージョン・インデックス）",
+    "panelAnswer": "DI",
+    "answerAliases": [
+      "ディフュージョンインデックス"
+    ],
+    "explanation": "改善している指標が過半数なら50%を上回り景気拡張局面とみなされます。現在はCIが中心ですが、景気の山・谷の判定などには引き続き使われます。",
+    "sourceTag": "景気指標"
+  },
+  {
+    "id": 95,
+    "category": "macro_indicators",
+    "difficulty": 2,
+    "question": "景気動向指数を構成する3つの系列のうち、鉱工業生産指数や有効求人倍率（除学卒）など、景気の現状とほぼ同じタイミングで動く指標から成るものは何？",
+    "answer": "一致指数",
+    "panelAnswer": "いっちしすう",
+    "answerAliases": [],
+    "explanation": "景気の現状を把握するための指数で、内閣府が毎月公表する基調判断（「改善」「悪化」など）や景気の転換点の判定において中心的に参照されます。",
+    "sourceTag": "景気指標"
+  },
+  {
+    "id": 96,
+    "category": "macro_indicators",
+    "difficulty": 2,
+    "question": "景気動向指数を構成する3つの系列のうち、新規求人数や新設住宅着工床面積、東証株価指数など、景気に数か月先立って動く指標から成るものは何？",
+    "answer": "先行指数",
+    "panelAnswer": "せんこうしすう",
+    "answerAliases": [],
+    "explanation": "数か月先の景気の動きを予測するために用いられる指数です。企業の設備投資の前段階である実質機械受注や消費者態度指数など11系列で構成されます。",
+    "sourceTag": "景気指標"
+  },
+  {
+    "id": 97,
+    "category": "macro_indicators",
+    "difficulty": 2,
+    "question": "景気動向指数を構成する3つの系列のうち、完全失業率や法人税収入、家計消費支出など、景気の動きから数か月から半年ほど後に反応する指標から成るものは何？",
+    "answer": "遅行指数",
+    "panelAnswer": "ちこうしすう",
+    "answerAliases": [],
+    "explanation": "景気の転換点を事後的に確認・裏付けするために使われる指数です。雇用調整や税収、物価などは景気変動から時間が経って表面化しやすい特徴があります。",
+    "sourceTag": "景気指標"
+  },
+  {
+    "id": 98,
+    "category": "macro_indicators",
+    "difficulty": 1,
+    "question": "タクシー運転手や小売店の店員、飲食店経営者など、地域の景気変化を肌で感じやすい職種の人々への聞き取りを基に内閣府が毎月公表する調査は何？",
+    "answer": "景気ウォッチャー調査",
+    "panelAnswer": "けいきうぉっちゃーちょうさ",
+    "answerAliases": [
+      "街角景気"
+    ],
+    "explanation": "身近な実感に基づくことから「街角景気」とも呼ばれます。現状判断と先行き判断のDIが50を上回ると景気が良いとみる回答が多いことを示します。",
+    "sourceTag": "景気指標"
+  },
+  {
+    "id": 99,
+    "category": "macro_indicators",
+    "difficulty": 1,
+    "question": "総務省が毎月公表しており、全国の世帯が購入する財やサービスの価格変動を総合的に測定する代表的な物価指標を、アルファベット3文字の略称で何という？",
+    "answer": "CPI（消費者物価指数）",
+    "panelAnswer": "CPI",
+    "answerAliases": [
+      "消費者物価指数"
+    ],
+    "explanation": "家計の消費構造を反映した買い物かごを想定して価格変化を指数化したもので、物価動向の把握や年金額の改定、金融政策の判断材料として重視されます。",
+    "sourceTag": "物価指標"
+  },
+  {
+    "id": 100,
+    "category": "macro_indicators",
+    "difficulty": 2,
+    "question": "日本の消費者物価指数のうち、天候不順や季節要因で価格が大きく振れやすい「生鮮食品」を除外して算出される指数を一般に何という？",
+    "answer": "コアCPI",
+    "panelAnswer": "コアCPI",
+    "answerAliases": [
+      "生鮮食品を除く総合"
+    ],
+    "explanation": "総務省の区分では「生鮮食品を除く総合」にあたり、日本では一時的な天候の影響を除いた基調的な物価動向を見る際の代表的な指標として使われます。",
+    "sourceTag": "物価指標"
+  },
+  {
+    "id": 101,
+    "category": "macro_indicators",
+    "difficulty": 3,
+    "question": "日本の消費者物価指数において、天候で動く生鮮食品だけでなく原油相場などの影響を受けるエネルギーも除外し、欧米基準に近く算出される指数を一般に何という？",
+    "answer": "コアコアCPI",
+    "panelAnswer": "コアコアCPI",
+    "answerAliases": [
+      "日本版コアコア"
+    ],
+    "explanation": "「生鮮食品及びエネルギーを除く総合」を指し、海外要因や政府のエネルギー補助金の振れを取り除いて、国内の基調的なインフレ圧力を測るのに用います。",
+    "sourceTag": "物価指標"
+  },
+  {
+    "id": 102,
+    "category": "macro_indicators",
+    "difficulty": 2,
+    "question": "日本銀行が毎月調査・公表しており、一般消費者向けではなく企業同士の取引における財の価格動向を示す、川上の物価指標を何という？",
+    "answer": "企業物価指数",
+    "panelAnswer": "きぎょうぶっかしすう",
+    "answerAliases": [
+      "CGPI",
+      "卸売物価指数"
+    ],
+    "explanation": "2002年に従来の「卸売物価指数」から改称されました。国内企業物価・輸出物価・輸入物価の3つで構成され、消費者物価への波及を先読みできます。",
+    "sourceTag": "物価指標"
+  },
+  {
+    "id": 103,
+    "category": "macro_indicators",
+    "difficulty": 1,
+    "question": "原則として毎月第1金曜日にアメリカ労働省が発表し、失業率や平均時給などの結果が世界中の為替・株式市場を動かす注目指標を何という？",
+    "answer": "雇用統計",
+    "panelAnswer": "こようとうけい",
+    "answerAliases": [
+      "米雇用統計"
+    ],
+    "explanation": "米連邦準備制度理事会（FRB）の金融政策（利上げ・利下げ）を左右する最重要指標の一つで、発表直後はドル円相場などが大きく動くことがあります。",
+    "sourceTag": "海外経済指標"
+  },
+  {
+    "id": 104,
+    "category": "macro_indicators",
+    "difficulty": 3,
+    "question": "アメリカの雇用統計の中で失業率と並び市場が最も重視する指標であり、農業を除く産業の事業所で働く給与支払い対象者数の水準を何という？",
+    "answer": "非農業部門雇用者数",
+    "panelAnswer": "NFP",
+    "answerAliases": [
+      "非農業部門雇用者数変化"
+    ],
+    "explanation": "英語の頭文字から「NFP」と略されます。事業所調査に基づき季節変動の大きい農業を除いた雇用の増減を示すため、米国景気の実態を敏感に映します。",
+    "sourceTag": "海外経済指標"
+  },
+  {
+    "id": 105,
+    "category": "macro_indicators",
+    "difficulty": 1,
+    "question": "総務省の「労働力調査」によって毎月算出され、15歳以上の労働力人口に占める「仕事がなく求職活動をしている人」の割合を何という？",
+    "answer": "完全失業率",
+    "panelAnswer": "かんぜんしつぎょうりつ",
+    "answerAliases": [],
+    "explanation": "就業者と求職中の失業者の合計（労働力人口）を分母として計算します。景気動向指数の遅行系列に含まれ、雇用情勢を測る基本指標です。",
+    "sourceTag": "労働統計"
+  },
+  {
+    "id": 106,
+    "category": "macro_indicators",
+    "difficulty": 1,
+    "question": "厚生労働省が毎月公表する労働市場の指標で、ハローワークに申し込まれた求職者1人当たりに対して何件の求人があるかを示す倍率を何という？",
+    "answer": "有効求人倍率",
+    "panelAnswer": "ゆうこうきゅうじんばいりつ",
+    "answerAliases": [],
+    "explanation": "「有効求人数 ÷ 有効求職者数」で求め、1倍を上回ると人手不足（求人が求職より多い）状態を示します。景気動向指数の一致系列にも採用されています。",
+    "sourceTag": "労働統計"
+  },
+  {
+    "id": 107,
+    "category": "macro_indicators",
+    "difficulty": 1,
+    "question": "総務省の「労働力調査」の区分において、15歳以上人口のうち働いている「就業者」と働く意思と能力を持つ「完全失業者」を合計した人口を何という？",
+    "answer": "労働力人口",
+    "panelAnswer": "ろうどうりょくじんこう",
+    "answerAliases": [],
+    "explanation": "15歳以上人口から専業主婦・主夫や学生、働く意思のない人など（非労働力人口）を除いた人口であり、完全失業率を算出する際の分母となります。",
+    "sourceTag": "労働統計"
+  },
+  {
+    "id": 108,
+    "category": "macro_indicators",
+    "difficulty": 2,
+    "question": "企業や一国全体が新たに生み出した付加価値のうち、給与や賞与、福利厚生費などの人件費にどれだけの割合が配分されたかを示す指標を何という？",
+    "answer": "労働分配率",
+    "panelAnswer": "ろうどうぶんぱいりつ",
+    "answerAliases": [],
+    "explanation": "「人件費 ÷ 付加価値額 × 100」で計算されます。高すぎると企業収益を圧迫し、低すぎると賃上げ余地が残っている状態と解釈されることがあります。",
+    "sourceTag": "マクロ指標"
+  },
+  {
+    "id": 109,
+    "category": "macro_indicators",
+    "difficulty": 1,
+    "question": "1970年代のオイルショック時に先進国で深刻化した、景気の停滞や後退と物価の持続的な上昇が同時進行する経済現象を何という？",
+    "answer": "スタグフレーション",
+    "panelAnswer": "スタグフレーション",
+    "answerAliases": [],
+    "explanation": "景気停滞（スタグネーション）とインフレーションを組み合わせた言葉です。景気対策の金融緩和が物価高を招くジレンマが生じます。",
+    "sourceTag": "マクロ経済"
+  },
+  {
+    "id": 110,
+    "category": "macro_indicators",
+    "difficulty": 2,
+    "question": "1970年代に米国の経済学者アーサー・オークンが考案したとされ、国の失業率とインフレ率を単純合計して国民生活の経済的苦しさを測る指標は何？",
+    "answer": "ミザリー指数",
+    "panelAnswer": "みざりーしすう",
+    "answerAliases": [
+      "苦痛指数"
+    ],
+    "explanation": "日本語では「苦痛指数」や「悲惨指数」とも呼ばれます。物価高と失業という生活への二重の打撃を簡便に把握でき、高いほど国民の不満が高まります。",
+    "sourceTag": "マクロ指標"
+  },
+  {
+    "id": 111,
+    "category": "macro_indicators",
+    "difficulty": 2,
+    "question": "1958年に発表された英国の賃金と失業のデータ分析に由来し、一般にインフレ率と失業率の間に見られるトレードオフの関係を描いたグラフを何という？",
+    "answer": "フィリップス曲線",
+    "panelAnswer": "ふぃりっぷすきょくせん",
+    "answerAliases": [],
+    "explanation": "A・W・フィリップスが発見した経験則に基づく曲線です。短期では右下がりの負の相関を示しますが、1970年代のスタグフレーションでは崩れました。",
+    "sourceTag": "マクロ理論"
+  },
+  {
+    "id": 112,
+    "category": "macro_indicators",
+    "difficulty": 3,
+    "question": "1962年にアメリカの経済学者が実証研究から見出した、失業率の低下と実質GDP成長率の上昇との間に成り立つ経験的な負の相関関係を何という？",
+    "answer": "オークンの法則",
+    "panelAnswer": "おーくんのほうそく",
+    "answerAliases": [],
+    "explanation": "アーサー・オークンが提唱しました。米国データでは失業率が1%低下すると実質GDPが約2〜3%上振れするなど、国により異なる係数が観察されます。",
+    "sourceTag": "マクロ理論"
+  },
+  {
+    "id": 113,
+    "category": "macro_indicators",
+    "difficulty": 1,
+    "question": "一国の経済活動が「好況・後退・不況・回復」の4つの局面を周期的に繰り返しながら長期的に変動していく波のことを、経済学で何という？",
+    "answer": "景気循環",
+    "panelAnswer": "けいきじゅんかん",
+    "answerAliases": [],
+    "explanation": "ビジネスサイクルとも呼ばれ、周期や発生要因によって在庫変動のキチン、設備投資のジュグラー、建設のクズネッツ、技術革新のコンドラチェフなどに分類されます。",
+    "sourceTag": "景気理論"
+  },
+  {
+    "id": 114,
+    "category": "macro_indicators",
+    "difficulty": 2,
+    "question": "1923年に発表された統計分析に由来し、企業の在庫投資の調整によって引き起こされるとされる約40か月周期の短期的な景気の波を何という？",
+    "answer": "キチン循環",
+    "panelAnswer": "きちんじゅんかん",
+    "answerAliases": [
+      "在庫循環",
+      "キチンの波"
+    ],
+    "explanation": "ジョセフ・キチンが提唱した約3〜4年周期の短期波動で、「在庫循環」とも呼ばれます。商品が売れ残って在庫が増えると生産が調整される動きが要因です。",
+    "sourceTag": "景気循環"
+  },
+  {
+    "id": 115,
+    "category": "macro_indicators",
+    "difficulty": 2,
+    "question": "19世紀にフランスの経済学者が見出し、後にシュンペーターが命名した、機械などの設備投資の更新周期による約10年周期の中期的な景気の波を何という？",
+    "answer": "ジュグラー循環",
+    "panelAnswer": "じゅぐらーじゅんかん",
+    "answerAliases": [
+      "設備投資循環",
+      "ジュグラーの波"
+    ],
+    "explanation": "クレマン・ジュグラーの研究に基づく約10年周期の中期波動で、「設備投資循環」とも呼ばれます。企業の工場や機械の買い替え・投資周期が背景にあります。",
+    "sourceTag": "景気循環"
+  },
+  {
+    "id": 116,
+    "category": "macro_indicators",
+    "difficulty": 2,
+    "question": "のちにノーベル経済学賞を受賞した経済学者が1930年に指摘した、住宅やビルなどの建設需要の変動に起因する約20年周期の景気の波を何という？",
+    "answer": "クズネッツ循環",
+    "panelAnswer": "くずねっつじゅんかん",
+    "answerAliases": [
+      "建設循環",
+      "クズネッツの波"
+    ],
+    "explanation": "サイモン・クズネッツが提唱した約20年周期の景気循環で、「建設循環」とも呼ばれます。住宅の建て替え周期や人口移動・インフラ建設などが影響します。",
+    "sourceTag": "景気循環"
+  },
+  {
+    "id": 117,
+    "category": "macro_indicators",
+    "difficulty": 2,
+    "question": "1920年代にソ連の経済学者が提唱し、蒸気機関や鉄道、ITなどの画期的な技術革新を原動力に約50年周期で現れるとされる長期的な景気の波を何という？",
+    "answer": "コンドラチェフ循環",
+    "panelAnswer": "こんどらちぇふじゅんかん",
+    "answerAliases": [
+      "技術革新循環",
+      "コンドラチェフの波"
+    ],
+    "explanation": "ニコライ・コンドラチェフが提唱し、シュンペーターが技術革新と結び付けて体系化した約50〜60年周期の長期波動です。技術革新循環とも呼ばれます。",
+    "sourceTag": "景気循環"
+  },
+  {
+    "id": 118,
+    "category": "macro_indicators",
+    "difficulty": 1,
+    "question": "内閣府が判定する景気基準日付において、景気の後退局面が底を打って終わり、再び拡張局面へと向かう転換点のことを何という？",
+    "answer": "景気の谷",
+    "panelAnswer": "けいきのたに",
+    "answerAliases": [],
+    "explanation": "景気循環における最も低い転換点です。内閣府の景気動向指数研究会などの議論を経て、転換点から一定期間経過した後に事後的に正式決定されます。",
+    "sourceTag": "景気基準"
+  },
+  {
+    "id": 119,
+    "category": "macro_indicators",
+    "difficulty": 1,
+    "question": "内閣府が判定する景気基準日付において、景気の拡張局面が頂点に達して終わり、後退局面へと向かう転換点のことを何という？",
+    "answer": "景気の山",
+    "panelAnswer": "けいきのやま",
+    "answerAliases": [],
+    "explanation": "景気循環における最も高い転換点です。「谷」からこの地点までが景気拡張局面となり、ここを過ぎると次の谷までが景気後退局面として記録されます。",
+    "sourceTag": "景気基準"
+  },
+  {
+    "id": 120,
+    "category": "macro_indicators",
+    "difficulty": 1,
+    "question": "1965年11月から1970年7月まで57か月間続き、高度経済成長期では最長で、日本が資本主義世界第2位の経済大国となった大型好景気を何という？",
+    "answer": "いざなぎ景気",
+    "panelAnswer": "いざなぎけいき",
+    "answerAliases": [],
+    "explanation": "「3C（カラーテレビ・クーラー・自動車）」が普及し、1968年にGNPで西ドイツを抜いた時期の好況です。大阪万博の閉幕前後まで続きました。",
+    "sourceTag": "日本経済史"
+  }
+]

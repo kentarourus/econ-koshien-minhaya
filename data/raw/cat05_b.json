@@ -1,0 +1,495 @@
+[
+  {
+    "id": 361,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "損益計算書において、営業利益に受取利息や支払利息などの営業外損益を加減して算出され、企業の通常の事業活動全体の収益力を示す利益は何？",
+    "answer": "経常利益",
+    "panelAnswer": "けいじょうりえき",
+    "answerAliases": [],
+    "explanation": "本業の利益に財務活動などの毎期経常的に発生する損益を加味した数値で、日本の企業分析で特に重視されます。",
+    "sourceTag": "損益計算書"
+  },
+  {
+    "id": 362,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "損益計算書において、経常利益に特別損益を加減したうえで法人税等を差し引き、その会計期間に企業が最終的に得た利益を何という？",
+    "answer": "当期純利益",
+    "panelAnswer": "とうきじゅんりえき",
+    "answerAliases": [
+      "最終利益"
+    ],
+    "explanation": "配当金の原資や内部留保の源となり、この数値を株価指標のEPSやROEの分子として計算に用います。",
+    "sourceTag": "損益計算書"
+  },
+  {
+    "id": 363,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "企業の総資産（総資本）のうち、銀行からの借入金など返済義務のある負債を除いた、株主資本等の返済不要な資本が占める割合を何という？",
+    "answer": "自己資本比率",
+    "panelAnswer": "じこしほんひりつ",
+    "answerAliases": [],
+    "explanation": "企業の財務安全性を測る代表指標で、数値が高いほど借金への依存度が低く倒産しにくい健全な体質と評価されます。",
+    "sourceTag": "財務分析"
+  },
+  {
+    "id": 364,
+    "category": "technical_corporate",
+    "difficulty": 2,
+    "question": "1年以内に現金化できる流動資産を、1年以内に支払うべき流動負債で割って百分率で表し、企業の短期的な支払い能力を測る指標は何？",
+    "answer": "流動比率",
+    "panelAnswer": "りゅうどうひりつ",
+    "answerAliases": [],
+    "explanation": "数値が高いほど短期の資金繰りに余裕があり、一般に200％以上が望ましく100％未満は要注意とされます。",
+    "sourceTag": "財務分析"
+  },
+  {
+    "id": 365,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "株価が1株当たり純利益の何倍まで買われているかを示し、一般に数値が低いほど利益に対して株価が割安とされる投資指標は何？",
+    "answer": "PER（株価収益率）",
+    "panelAnswer": "PER",
+    "answerAliases": [
+      "株価収益率"
+    ],
+    "explanation": "Price Earnings Ratioの略で、時価総額を純利益で割っても算出でき、投資回収年数の目安とも見なされます。",
+    "sourceTag": "投資指標"
+  },
+  {
+    "id": 366,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "株価が1株当たり純資産の何倍かを示し、2023年に東京証券取引所が「1倍割れ」の企業に改善策の開示を要請して注目された投資指標は何？",
+    "answer": "PBR（株価純資産倍率）",
+    "panelAnswer": "PBR",
+    "answerAliases": [
+      "株価純資産倍率"
+    ],
+    "explanation": "Price Book-value Ratioの略で、1倍を下回ると企業の解散価値よりも株価が安い状態と評価されます。",
+    "sourceTag": "投資指標"
+  },
+  {
+    "id": 367,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "当期純利益を自己資本で割って算出し、株主が出資した元手を使って企業がどれだけ効率よく利益を稼いでいるかを示す経営指標は何？",
+    "answer": "ROE（自己資本利益率）",
+    "panelAnswer": "ROE",
+    "answerAliases": [
+      "自己資本利益率"
+    ],
+    "explanation": "Return On Equityの略で、2014年の伊藤レポートでは日本企業に8％以上を目指すことが提言されました。",
+    "sourceTag": "投資指標"
+  },
+  {
+    "id": 368,
+    "category": "technical_corporate",
+    "difficulty": 2,
+    "question": "当期純利益などを自己資本だけでなく負債も含めた総資産で割って算出し、企業が保有するすべての資産をどれだけ効率的に活用したかを示す指標は何？",
+    "answer": "ROA（総資産利益率）",
+    "panelAnswer": "ROA",
+    "answerAliases": [
+      "総資産利益率"
+    ],
+    "explanation": "Return On Assetsの略で、借入金によるレバレッジ効果の影響を受けにくく事業そのものの資産効率を測れます。",
+    "sourceTag": "投資指標"
+  },
+  {
+    "id": 369,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "当期純利益のうちどれだけの割合を株主への配当金として還元しているかを示し、企業の利益配分の方針がわかる指標は何？",
+    "answer": "配当性向",
+    "panelAnswer": "はいとうせいこう",
+    "answerAliases": [],
+    "explanation": "1株当たり配当金÷EPSでも計算でき、成熟企業ほど高く、成長投資を優先する企業ほど低くなる傾向があります。",
+    "sourceTag": "投資指標"
+  },
+  {
+    "id": 370,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "購入した株価に対して、1年間にどれだけの割合の配当金を受け取れるかを示す「1株当たり年間配当金÷株価」の指標を何という？",
+    "answer": "配当利回り",
+    "panelAnswer": "はいとうりまわり",
+    "answerAliases": [],
+    "explanation": "株式投資のインカムゲインを測る指標ですが、業績悪化による減配リスクや株価下落で数値が上がっていないか確認が必要です。",
+    "sourceTag": "投資指標"
+  },
+  {
+    "id": 371,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "上場企業の株価に発行済株式総数を掛けて算出され、株式市場がその企業全体をいくらと評価しているかを表す金額を何という？",
+    "answer": "時価総額",
+    "panelAnswer": "じかそうがく",
+    "answerAliases": [],
+    "explanation": "企業の規模や株式市場での評価額を比較する基本指標であり、株価上昇や新株発行による株式数増加で膨らみます。",
+    "sourceTag": "企業価値"
+  },
+  {
+    "id": 372,
+    "category": "technical_corporate",
+    "difficulty": 2,
+    "question": "当期純利益を自己株式を除く期中平均株式数で割って算出され、PERを計算する際の分母としても使われる収益力指標は何？",
+    "answer": "EPS（1株当たり純利益）",
+    "panelAnswer": "EPS",
+    "answerAliases": [
+      "1株当たり純利益"
+    ],
+    "explanation": "Earnings Per Shareの略で、自社株買いにより株式数が減ると上昇し、1株の価値向上につながります。",
+    "sourceTag": "投資指標"
+  },
+  {
+    "id": 373,
+    "category": "technical_corporate",
+    "difficulty": 2,
+    "question": "企業の純資産を自己株式を除く期末発行済株式数で割って算出され、PBRの分母や1株あたりの解散価値の目安とされる指標は何？",
+    "answer": "BPS（1株当たり純資産）",
+    "panelAnswer": "BPS",
+    "answerAliases": [
+      "1株当たり純資産"
+    ],
+    "explanation": "Book-value Per Shareの略で、企業が利益を内部留保として積み上げるほど増加し、財務の安定性を示します。",
+    "sourceTag": "投資指標"
+  },
+  {
+    "id": 374,
+    "category": "technical_corporate",
+    "difficulty": 3,
+    "question": "税引前利益に支払利息と減価償却費を足し戻して算出され、国ごとの金利や税制、償却方法の違いを除いて企業の稼ぐ力を国際比較する指標は何？",
+    "answer": "EBITDA",
+    "panelAnswer": "EBITDA",
+    "answerAliases": [],
+    "explanation": "営業利益に減価償却費を加えても概算でき、M&Aにおける買収価格の妥当性評価（EV/EBITDA倍率等）によく使われます。",
+    "sourceTag": "企業価値指標"
+  },
+  {
+    "id": 375,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "企業の経営分析において、売上高と固定費・変動費の合計である総費用がちょうど等しくなり、利益がゼロになる売上高の水準を何という？",
+    "answer": "損益分岐点",
+    "panelAnswer": "そんえきぶんきてん",
+    "answerAliases": [
+      "BEP"
+    ],
+    "explanation": "これより売上が多ければ黒字、少なければ赤字となり、「固定費÷（1−変動費率）」の式で求めることができます。",
+    "sourceTag": "管理会計"
+  },
+  {
+    "id": 376,
+    "category": "technical_corporate",
+    "difficulty": 2,
+    "question": "企業買収の際に対象企業の時価純資産を上回って支払ったブランド力などの超過収益力を指し、日本基準では20年以内に償却される無形固定資産は何？",
+    "answer": "のれん",
+    "panelAnswer": "のれん",
+    "answerAliases": [
+      "営業権"
+    ],
+    "explanation": "国際会計基準（IFRS）では定期償却せず毎期の減損テストを行う一方、日本の会計基準では20年以内の規則的償却が必要です。",
+    "sourceTag": "企業会計"
+  },
+  {
+    "id": 377,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "建物や機械設備など長期間使用する固定資産の取得費用を、一括で費用にせず法定の耐用年数にわたって分割計上する会計処理を何という？",
+    "answer": "減価償却",
+    "panelAnswer": "げんかしょうきゃく",
+    "answerAliases": [],
+    "explanation": "毎期定額法や定率法で費用計上され、実際の現金支出を伴わない費用のためキャッシュ・フロー計算書では利益に足し戻されます。",
+    "sourceTag": "会計基礎"
+  },
+  {
+    "id": 378,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "企業が獲得した利益から法人税の支払いや株主への配当を差し引き、将来の投資や危機への備えとして社内に蓄積した金額を一般に何という？",
+    "answer": "内部留保",
+    "panelAnswer": "ないぶりゅうほ",
+    "answerAliases": [
+      "利益剰余金"
+    ],
+    "explanation": "会計上は貸借対照表の純資産にある利益剰余金がほぼ対応し、必ずしも現金のまま保有されているわけではありません。",
+    "sourceTag": "企業財務"
+  },
+  {
+    "id": 379,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "架空売上の計上や在庫の過大評価、費用の先送りなどの不正な会計操作によって、企業の業績や財政状態を実態より良く見せかける行為を何という？",
+    "answer": "粉飾決算",
+    "panelAnswer": "ふんしょくけっさん",
+    "answerAliases": [],
+    "explanation": "銀行や投資家を欺く違法行為で金融商品取引法違反等に問われ、逆に利益を小さく見せる行為は「逆粉飾」と呼ばれます。",
+    "sourceTag": "企業会計"
+  },
+  {
+    "id": 380,
+    "category": "technical_corporate",
+    "difficulty": 2,
+    "question": "公認会計士法に基づき5人以上の公認会計士が社員となって設立され、上場企業などの財務諸表が適正に作成されているかを独立の立場から検証する法人は何？",
+    "answer": "監査法人",
+    "panelAnswer": "かんさほうじん",
+    "answerAliases": [],
+    "explanation": "証券市場の信頼性を守る「市場の番人」の役割を担い、日本では大手4法人が「四大監査法人（Big4）」と呼ばれます。",
+    "sourceTag": "企業会計"
+  },
+  {
+    "id": 381,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "事業拡大や技術獲得、事業承継などを目的に行われる、英語で「合併」と「買収」を意味する2語の頭文字をつなげた企業再編の総称は何？",
+    "answer": "M&A",
+    "panelAnswer": "MA",
+    "answerAliases": [
+      "企業の合併買収"
+    ],
+    "explanation": "買収側と対象側の合意で進む友好的手法だけでなく敵対的手法も含まれ、近年は中小企業の事業承継手段としても急増しています。",
+    "sourceTag": "企業再編"
+  },
+  {
+    "id": 382,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "企業の経営権取得などを目的に、買付価格・期間・株数をあらかじめ公告して取引所外などで不特定多数の株主から株式を買い集める手法は何？",
+    "answer": "TOB（株式公開買付け）",
+    "panelAnswer": "TOB",
+    "answerAliases": [
+      "株式公開買付け"
+    ],
+    "explanation": "Take-Over Bidの略で、2024年改正金融商品取引法（2026年施行）では強制義務の対象が3分の1超から30％超へ引き下げられました。",
+    "sourceTag": "M&A"
+  },
+  {
+    "id": 383,
+    "category": "technical_corporate",
+    "difficulty": 2,
+    "question": "現在の経営陣が投資ファンドなどと組んで自社の株式を買い取り、非上場化などを行ってオーナー経営者として経営権を取得する買収手法は何？",
+    "answer": "MBO（経営陣による買収）",
+    "panelAnswer": "MBO",
+    "answerAliases": [
+      "マネジメントバイアウト"
+    ],
+    "explanation": "Management Buyoutの略で、短期的な株価に左右されず迅速に構造改革を進めたい場合などに活用されます。",
+    "sourceTag": "M&A"
+  },
+  {
+    "id": 384,
+    "category": "technical_corporate",
+    "difficulty": 3,
+    "question": "買収側が自己資金を少なく抑え、買収対象企業の資産や将来のキャッシュ・フローを担保にして多額の借入金で買収資金を賄う手法は何？",
+    "answer": "LBO（レバレッジド・バイアウト）",
+    "panelAnswer": "LBO",
+    "answerAliases": [
+      "レバレッジドバイアウト"
+    ],
+    "explanation": "Leveraged Buyoutの略で、てこの原理のように高い投資収益率を狙える反面、買収後の対象企業に重い負債が残ります。",
+    "sourceTag": "M&A"
+  },
+  {
+    "id": 385,
+    "category": "technical_corporate",
+    "difficulty": 2,
+    "question": "敵対的買収を仕掛けられた企業を救うため、対象企業の経営陣と合意したうえで対抗して友好的な買収提案を行う第三者企業を何という？",
+    "answer": "ホワイトナイト",
+    "panelAnswer": "ホワイトナイト",
+    "answerAliases": [
+      "白馬の騎士"
+    ],
+    "explanation": "敵対的買収者より高い買付価格を提示して買収を阻止する「白馬の騎士」に由来する、代表的な買収防衛策のひとつです。",
+    "sourceTag": "敵対的買収防衛"
+  },
+  {
+    "id": 386,
+    "category": "technical_corporate",
+    "difficulty": 2,
+    "question": "買収者の持株比率が一定水準を超えた際、買収者以外の既存株主に有利な条件で新株予約権を行使させて持株比率を希薄化させる買収防衛策は何？",
+    "answer": "ポイズンピル",
+    "panelAnswer": "ポイズンピル",
+    "answerAliases": [
+      "毒薬条項"
+    ],
+    "explanation": "飲み込むと毒になる「毒薬条項」に由来し、買収者の買収コストを急増させて敵対的買収を思いとどまらせる効果があります。",
+    "sourceTag": "敵対的買収防衛"
+  },
+  {
+    "id": 387,
+    "category": "technical_corporate",
+    "difficulty": 3,
+    "question": "買収が成立して解任されることになった対象企業の経営陣に対し、巨額の退職金を支払う契約をあらかじめ結び買収コストを吊り上げる防衛策は何？",
+    "answer": "ゴールデン・パラシュート",
+    "panelAnswer": "ゴールデンパラシュート",
+    "answerAliases": [
+      "黄金の落下傘"
+    ],
+    "explanation": "経営陣が巨額の報酬を手に安全に脱出する「黄金の落下傘」に例えられますが、既存株主の利益に反するとの批判もあります。",
+    "sourceTag": "敵対的買収防衛"
+  },
+  {
+    "id": 388,
+    "category": "technical_corporate",
+    "difficulty": 3,
+    "question": "敵対的買収者の主な狙いである自社の優良事業や中核資産をあえて第三者へ売却し、会社の買収魅力を奪って撃退する防衛策を何という？",
+    "answer": "クラウンジュエル",
+    "panelAnswer": "クラウンジュエル",
+    "answerAliases": [
+      "焦土作戦"
+    ],
+    "explanation": "「王冠の宝石」を意味する英語に由来し、自ら企業価値を毀損するため「焦土作戦」とも呼ばれる究極の防衛策です。",
+    "sourceTag": "敵対的買収防衛"
+  },
+  {
+    "id": 389,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "株式会社が設備投資や財務基盤の強化を目的に、新たに株式を発行して株主から資金を調達し資本金を増加させる手続きを何という？",
+    "answer": "増資",
+    "panelAnswer": "ぞうし",
+    "answerAliases": [
+      "新株発行"
+    ],
+    "explanation": "公募・株主割当・第三者割当などの方法があり、返済不要の自己資本が増える一方、1株あたり価値の希薄化を招く面もあります。",
+    "sourceTag": "資金調達"
+  },
+  {
+    "id": 390,
+    "category": "technical_corporate",
+    "difficulty": 2,
+    "question": "不特定多数への公募や既存株主への割当ではなく、取引先や業務提携先など特定の相手のみに新株を引き受ける権利を与えて行う資金調達は何？",
+    "answer": "第三者割当増資",
+    "panelAnswer": "だいさんしゃわりあてぞうし",
+    "answerAliases": [],
+    "explanation": "資本業務提携や事業再生の場面でよく使われますが、既存株主の持株比率が下がるため有利発行には株主総会特別決議が必要です。",
+    "sourceTag": "資金調達"
+  },
+  {
+    "id": 391,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "企業の不祥事を防ぎ、株主をはじめとする利害関係者の立場を踏まえて透明・公正かつ迅速な意思決定を促すための経営監視・統治の仕組みを何という？",
+    "answer": "コーポレートガバナンス",
+    "panelAnswer": "こーぽれーとがばなんす",
+    "answerAliases": [
+      "企業統治"
+    ],
+    "explanation": "2015年に金融庁と東証が策定した行動規範（コード）に基づき、社外取締役の活用など日本企業の統治改革が進みました。",
+    "sourceTag": "企業経営"
+  },
+  {
+    "id": 392,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "2021年3月施行の改正会社法で上場大会社等に設置が義務付けられ、業務執行から独立した外部の立場から経営を監督する役員を何という？",
+    "answer": "社外取締役",
+    "panelAnswer": "しゃがいとりしまりやく",
+    "answerAliases": [],
+    "explanation": "社内論理に偏らない客観的な視点から経営陣を監視し、東証プライム市場の企業には独立した同役員を3分の1以上置くことが求められます。",
+    "sourceTag": "企業統治"
+  },
+  {
+    "id": 393,
+    "category": "technical_corporate",
+    "difficulty": 2,
+    "question": "企業の発行済株式を一定割合保有し、経営陣に対して増配や自社株買い、不採算事業の売却などを積極的に要求・提案して企業価値向上を迫る投資家を何という？",
+    "answer": "アクティビスト",
+    "panelAnswer": "アクティビスト",
+    "answerAliases": [
+      "物言う株主"
+    ],
+    "explanation": "日本語では「物言う株主」と呼ばれ、株主提案や議決権行使を通じて経営に圧力をかけ、近年日本市場でも影響力を強めています。",
+    "sourceTag": "資本市場"
+  },
+  {
+    "id": 394,
+    "category": "technical_corporate",
+    "difficulty": 2,
+    "question": "親会社と、その親会社に議決権の過半数などを握られた子会社の双方が同時に証券取引所に株式を公開している状態を何という？",
+    "answer": "親子上場",
+    "panelAnswer": "おやこじょうじょう",
+    "answerAliases": [],
+    "explanation": "親会社の利益が優先され子会社の一般株主が不利益を被る利益相反が懸念され、近年は完全子会社化など解消の動きが進んでいます。",
+    "sourceTag": "企業統治"
+  },
+  {
+    "id": 395,
+    "category": "technical_corporate",
+    "difficulty": 3,
+    "question": "金融商品取引法に基づき、有価証券報告書や大量保有報告書などをインターネット上で閲覧・提出できる、金融庁運営の電子開示システムは何？",
+    "answer": "EDINET",
+    "panelAnswer": "EDINET",
+    "answerAliases": [
+      "有価証券報告書開示システム"
+    ],
+    "explanation": "Electronic Disclosure for Investors' NETworkの略で、2008年からXBRL形式での提出が導入されました。",
+    "sourceTag": "企業開示"
+  },
+  {
+    "id": 396,
+    "category": "technical_corporate",
+    "difficulty": 2,
+    "question": "2024年4月からは第1・第3四半期報告書の廃止に伴い四半期開示が一本化された、証券取引所の規則に基づき上場企業が決算発表時に速報する業績サマリー書類は何？",
+    "answer": "決算短信",
+    "panelAnswer": "けっさんたんしん",
+    "answerAliases": [],
+    "explanation": "期末後45日以内の開示が適当とされ、確定した売上や利益に加えて次期の業績予想や配当予想がいち早く示されます。",
+    "sourceTag": "企業開示"
+  },
+  {
+    "id": 397,
+    "category": "technical_corporate",
+    "difficulty": 2,
+    "question": "M&Aの決定や業績予想の修正など投資判断に重要な影響を与える会社情報を、東証のTDnetなどを通じて投資家へ速やかに公平公表する制度を何という？",
+    "answer": "適時開示",
+    "panelAnswer": "てきじかいじ",
+    "answerAliases": [
+      "タイムリーディスクロージャー"
+    ],
+    "explanation": "証券取引所の上場規程に基づく義務であり、この情報伝達システムを通じて公表された時点がインサイダー取引規制の公表基準となります。",
+    "sourceTag": "企業開示"
+  },
+  {
+    "id": 398,
+    "category": "technical_corporate",
+    "difficulty": 2,
+    "question": "M&Aや大規模投資を実行する前に、対象企業の財務・法務・税務・事業などの実態や潜在リスクを専門家が詳細に調査・精査するプロセスを何という？",
+    "answer": "デューデリジェンス",
+    "panelAnswer": "デューデリジェンス",
+    "answerAliases": [
+      "DD",
+      "買収監査"
+    ],
+    "explanation": "略してDDや買収監査と呼ばれ、簿外債務や訴訟リスクの有無を見極めて適正な買収価額や契約条件を決めるために不可欠です。",
+    "sourceTag": "M&A"
+  },
+  {
+    "id": 399,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "自ら具体的な製造や販売などの事業をほとんど行わず、グループ内他社の株式を保有して事業活動を支配・管理することを主な目的とする会社を何という？",
+    "answer": "持株会社",
+    "panelAnswer": "もちかぶがいしゃ",
+    "answerAliases": [
+      "ホールディングス"
+    ],
+    "explanation": "1997年の独占禁止法改正で純粋な形態が解禁され、経営統合や迅速なグループ戦略の立案に広く用いられています。",
+    "sourceTag": "企業形態"
+  },
+  {
+    "id": 400,
+    "category": "technical_corporate",
+    "difficulty": 1,
+    "question": "企業が事業活動を行ううえで、法律や規則を守るだけでなく、社会的な倫理観や企業道徳・社内規程も含めて誠実に順守する姿勢を何という？",
+    "answer": "コンプライアンス",
+    "panelAnswer": "コンプライアンス",
+    "answerAliases": [
+      "法令遵守"
+    ],
+    "explanation": "「法令遵守」と訳され、企業不祥事の未然防止や社会的信用の維持のため、内部通報制度の整備などとともに重視されています。",
+    "sourceTag": "企業倫理"
+  }
+]

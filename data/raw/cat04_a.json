@@ -1,0 +1,480 @@
+[
+  {
+    "id": 241,
+    "category": "stocks_securities",
+    "difficulty": 1,
+    "question": "東京・名古屋・福岡・札幌などに置かれ、株式や債券の売買注文を集中させて公正な価格形成と円滑な流通を担う公設市場を一般に何というでしょう？",
+    "answer": "証券取引所",
+    "panelAnswer": "しょうけんとりひきじょ",
+    "answerAliases": [],
+    "explanation": "株式や債券などの有価証券を効率的・公正に売買するための公設市場です。日本では東京・名古屋・福岡・札幌の4都市に設けられています。",
+    "sourceTag": "証券市場"
+  },
+  {
+    "id": 242,
+    "category": "stocks_securities",
+    "difficulty": 1,
+    "question": "2022年4月の東証市場区分再編で誕生した3市場のうち、グローバルな機関投資家の投資対象となり高いガバナンスを備える最上位市場は何でしょう？",
+    "answer": "プライム市場",
+    "panelAnswer": "ぷらいむしじょう",
+    "answerAliases": [],
+    "explanation": "2022年4月の東証再編で旧東証一部などから移行した最上位区分です。高い流動性とガバナンス水準、海外投資家との建設的な対話が求められます。",
+    "sourceTag": "東証市場区分"
+  },
+  {
+    "id": 243,
+    "category": "stocks_securities",
+    "difficulty": 1,
+    "question": "2022年4月の東証再編で設けられた3市場のうち、公開市場での投資対象に足る一定の時価総額と基本ガバナンスを持つ中核市場は何でしょう？",
+    "answer": "スタンダード市場",
+    "panelAnswer": "すたんだーどしじょう",
+    "answerAliases": [],
+    "explanation": "旧東証二部やJASDAQスタンダードの企業を中心に構成された東証の中核市場です。安定した事業基盤を持つ多くの中堅企業が上場しています。",
+    "sourceTag": "東証市場区分"
+  },
+  {
+    "id": 244,
+    "category": "stocks_securities",
+    "difficulty": 1,
+    "question": "2022年4月の東証再編で旧マザーズなどを受け継ぎ新設された、高い成長可能性を持つ一方リスクも比較的高い新興企業向けの市場は何でしょう？",
+    "answer": "グロース市場",
+    "panelAnswer": "ぐろーすしじょう",
+    "answerAliases": [],
+    "explanation": "旧マザーズなどの系譜を引く新興企業向け市場です。高い成長可能性の一方で事業リスクも高く、成長に向けた事業計画や進捗の適切な開示が重視されます。",
+    "sourceTag": "東証市場区分"
+  },
+  {
+    "id": 245,
+    "category": "stocks_securities",
+    "difficulty": 1,
+    "question": "東証プライム上場の代表的な225銘柄を対象とし、日本経済新聞社が株価平均方式で算出・公表している日本の代表的株価指数は何でしょう？",
+    "answer": "日経平均株価",
+    "panelAnswer": "にっけいへいきんかぶか",
+    "answerAliases": [
+      "日経225",
+      "日経平均"
+    ],
+    "explanation": "1950年から算出される日本を代表する株価指数です。株価の高い値がさ株の影響を受けやすい修正平均方式で、毎年構成銘柄の定期見直しが行われます。",
+    "sourceTag": "株価指数"
+  },
+  {
+    "id": 246,
+    "category": "stocks_securities",
+    "difficulty": 1,
+    "question": "東京証券取引所の旧第一部全銘柄を対象に始まり、1968年1月4日を基準値100として時価総額加重平均で算出される日本の代表的な株価指数は何でしょう？",
+    "answer": "TOPIX（東証株価指数）",
+    "panelAnswer": "TOPIX",
+    "answerAliases": [
+      "東証株価指数"
+    ],
+    "explanation": "東京証券取引所（現JPX総研）が算出する指数で、市場全体の時価総額の動きを反映します。東証再編に伴い構成銘柄の段階的な見直しが進められています。",
+    "sourceTag": "株価指数"
+  },
+  {
+    "id": 247,
+    "category": "stocks_securities",
+    "difficulty": 2,
+    "question": "日本取引所グループと日本経済新聞社が2014年に共同開発し、ROEや営業利益など資本効率に優れた400社で構成される株価指数は何でしょう？",
+    "answer": "JPX日経インデックス400",
+    "panelAnswer": "JPX400",
+    "answerAliases": [
+      "JPX日経400"
+    ],
+    "explanation": "投資者にとって投資魅力の高い会社を基準に選定された400銘柄の指数です。日本企業の資本効率やコーポレートガバナンス意識を高める狙いがあります。",
+    "sourceTag": "株価指数"
+  },
+  {
+    "id": 248,
+    "category": "stocks_securities",
+    "difficulty": 1,
+    "question": "米国の主要30銘柄の株価平均を基に算出され、1896年に工業株12種として始まった歴史を持つニューヨーク市場の代表的株価指数は何でしょう？",
+    "answer": "ダウ平均株価",
+    "panelAnswer": "だうへいきんかぶか",
+    "answerAliases": [
+      "NYダウ",
+      "ダウ工業株30種平均"
+    ],
+    "explanation": "正式名称はダウ工業株30種平均で、S&Pダウ・ジョーンズ・インデックスが算出します。米国主要30社の株価単純平均を修正して算出される指数です。",
+    "sourceTag": "海外株価指数"
+  },
+  {
+    "id": 249,
+    "category": "stocks_securities",
+    "difficulty": 1,
+    "question": "ニューヨーク証券取引所やナスダックに上場する米国の主要500社を時価総額加重平均で算出し、米国株市場の約8割をカバーする株価指数は何でしょう？",
+    "answer": "S&P500",
+    "panelAnswer": "SP500",
+    "answerAliases": [],
+    "explanation": "米国株式市場の時価総額の約8割をカバーする代表的な株価指数です。時価総額や流動性、黒字実績など一定の基準を満たした主要500社で構成されます。",
+    "sourceTag": "海外株価指数"
+  },
+  {
+    "id": 250,
+    "category": "stocks_securities",
+    "difficulty": 1,
+    "question": "1971年に全米証券業協会によって世界初の電子株式市場として開設され、GAFAMなど米国の主要IT・ハイテク企業が多く上場する市場は何でしょう？",
+    "answer": "ナスダック",
+    "panelAnswer": "ナスダック",
+    "answerAliases": [
+      "NASDAQ"
+    ],
+    "explanation": "1971年に取引所フロアを持たない電子取引システムとして誕生しました。現在はITやバイオなど成長企業が多く集まる米国有数の株式市場です。",
+    "sourceTag": "海外市場"
+  },
+  {
+    "id": 251,
+    "category": "stocks_securities",
+    "difficulty": 1,
+    "question": "株式や不動産の売却による売買差益ではなく、株式の配当金や債券の利子、家賃収入のように資産を保有し続けることで得る収益を何というでしょう？",
+    "answer": "インカムゲイン",
+    "panelAnswer": "インカムゲイン",
+    "answerAliases": [],
+    "explanation": "資産を売却せず保有し続けることで安定的・継続的に受け取れる収益を指します。売却による値上がり益（キャピタルゲイン）と対比されます。",
+    "sourceTag": "投資基礎"
+  },
+  {
+    "id": 252,
+    "category": "stocks_securities",
+    "difficulty": 1,
+    "question": "株式の配当や債券の利子などの保有収益とは対照的に、保有している株式や債券・不動産などを売却した際に得られる売買差益を何というでしょう？",
+    "answer": "キャピタルゲイン",
+    "panelAnswer": "キャピタルゲイン",
+    "answerAliases": [
+      "値上がり益"
+    ],
+    "explanation": "購入した資産の価格が上昇したタイミングで売却して得る利益のことです。反対に売却によって生じた損失はキャピタルロスと呼ばれます。",
+    "sourceTag": "投資基礎"
+  },
+  {
+    "id": 253,
+    "category": "stocks_securities",
+    "difficulty": 1,
+    "question": "株式会社が事業で得た利益の一部を、保有する株数に応じて株主へ分配するお金のことで、投資信託の分配金とは区別されるものを何というでしょう？",
+    "answer": "配当金",
+    "panelAnswer": "はいとうきん",
+    "answerAliases": [
+      "配当"
+    ],
+    "explanation": "企業が計上した剰余金から株主への利益還元として支払われる金銭です。決算期末や中間期末を基準に、保有株数に応じて支払われます。",
+    "sourceTag": "株式基礎"
+  },
+  {
+    "id": 254,
+    "category": "stocks_securities",
+    "difficulty": 1,
+    "question": "企業が一定数以上の株を保有する投資家に対し、配当金とは別に自社製品や食事券・割引券などを贈る日本独自の株主還元制度を何というでしょう？",
+    "answer": "株主優待",
+    "panelAnswer": "かぶぬしゆうたい",
+    "answerAliases": [],
+    "explanation": "個人投資家を呼び込む目的で日本の上場企業に広く普及した制度です。近年は機関投資家との公平性の観点から廃止し配当へ集約する動きもあります。",
+    "sourceTag": "株式基礎"
+  },
+  {
+    "id": 255,
+    "category": "stocks_securities",
+    "difficulty": 1,
+    "question": "企業が時価総額を変えずに既存の1株を複数株へ細かく分け、1株当たりの株価を引き下げて個人投資家が買いやすくする措置を何というでしょう？",
+    "answer": "株式分割",
+    "panelAnswer": "かぶしきぶんかつ",
+    "answerAliases": [],
+    "explanation": "1株を2株や10株などに分けることで最低投資金額を引き下げ、株式の流動性を高める施策です。新NISA開始を契機に実施する企業も増えました。",
+    "sourceTag": "株式基礎"
+  },
+  {
+    "id": 256,
+    "category": "stocks_securities",
+    "difficulty": 2,
+    "question": "株式分割とは反対に、たとえば10株を1株にするなど既存の複数株をまとめて発行済株式数を減らし、1株当たり株価を引き上げる措置を何というでしょう？",
+    "answer": "株式併合",
+    "panelAnswer": "かぶしきへいごう",
+    "answerAliases": [],
+    "explanation": "複数の株式を1株に統合する手続きで、企業の時価総額自体は変わりません。売買単位の調整や非公開化に向けた少数株主の整理などで用いられます。",
+    "sourceTag": "株式基礎"
+  },
+  {
+    "id": 257,
+    "category": "stocks_securities",
+    "difficulty": 2,
+    "question": "企業が手元資金で自らの発行済み株式を市場から買い戻し、EPSやROEを向上させる増配と並ぶ代表的な株主還元策を何というでしょう？",
+    "answer": "自社株買い",
+    "panelAnswer": "じしゃかぶがい",
+    "answerAliases": [
+      "自己株式取得"
+    ],
+    "explanation": "発行した株を企業自身が市場等から買い戻す行為です。流通株式や自己資本の圧縮を通じて1株当たり価値が高まるため、主要な株主還元策となっています。",
+    "sourceTag": "株主還元"
+  },
+  {
+    "id": 258,
+    "category": "stocks_securities",
+    "difficulty": 2,
+    "question": "配当や優待をもらえる最終取引日の翌営業日にあたり、この日に株を買っても当期の資格を得られず理論上株価が下がりやすい日を何というでしょう？",
+    "answer": "権利落ち日",
+    "panelAnswer": "けんりおちび",
+    "answerAliases": [],
+    "explanation": "2019年以降のT+2決済では権利確定日の1営業日前が該当します。配当や優待の分だけ投資価値が下がるため、理論上は株価が下落しやすくなります。",
+    "sourceTag": "株式取引"
+  },
+  {
+    "id": 259,
+    "category": "stocks_securities",
+    "difficulty": 2,
+    "question": "多くの企業では決算期末日に設定され、この日の株主名簿に記載されていることで配当や株主優待の受領資格が決まる基準日を何というでしょう？",
+    "answer": "権利確定日",
+    "panelAnswer": "けんりかくていび",
+    "answerAliases": [],
+    "explanation": "この日に株主であるためには、約定から受渡しまで2営業日（T+2）かかるため、2営業日前の権利付き最終日までに購入しておく必要があります。",
+    "sourceTag": "株式取引"
+  },
+  {
+    "id": 260,
+    "category": "stocks_securities",
+    "difficulty": 1,
+    "question": "日本の証券取引所では2018年10月に100株へ統一された、売買や株主総会での議決権行使のまとまりとなる株数を定款で定める制度を何というでしょう？",
+    "answer": "単元株制度",
+    "panelAnswer": "たんげんかぶせいど",
+    "answerAliases": [
+      "単元株"
+    ],
+    "explanation": "上場株式の売買単位を一定株数にまとめる会社法上の制度です。2018年に全上場企業の売買単位が100株に統一され、1単位ごとに1議決権が付与されます。",
+    "sourceTag": "株式取引"
+  },
+  {
+    "id": 261,
+    "category": "stocks_securities",
+    "difficulty": 1,
+    "question": "通常の売買単位である100株（1単元）に満たない1株や10株単位から少額で株式を購入できる取引サービスを、総称して何というでしょう？",
+    "answer": "ミニ株",
+    "panelAnswer": "みにかぶ",
+    "answerAliases": [
+      "単元未満株",
+      "株式ミニ投資"
+    ],
+    "explanation": "100株単位では高額になる銘柄も少額から買えるため分散投資に向いています。1株からの購入でも保有株数に応じた配当金を受け取れます。",
+    "sourceTag": "株式取引"
+  },
+  {
+    "id": 262,
+    "category": "stocks_securities",
+    "difficulty": 1,
+    "question": "未上場企業が資金調達などのため、証券取引所に初めて自社株を公開し一般投資家へ広く売り出すことを、アルファベット3文字で何というでしょう？",
+    "answer": "IPO（新規上場）",
+    "panelAnswer": "IPO",
+    "answerAliases": [
+      "新規株式公開",
+      "新規公開株"
+    ],
+    "explanation": "Initial Public Offeringの略で、日本語では新規株式公開といいます。創業者やベンチャーキャピタルが株式を現金化する手段にもなります。",
+    "sourceTag": "株式市場"
+  },
+  {
+    "id": 263,
+    "category": "stocks_securities",
+    "difficulty": 2,
+    "question": "新規上場のIPOに際して需要積み上げ方式で決定され、上場後の初値と対比して騰落率が計算される、上場前の売り出し基準価格を何というでしょう？",
+    "answer": "公開価格",
+    "panelAnswer": "こうかいかかく",
+    "answerAliases": [],
+    "explanation": "IPO時に投資家が購入する基準価格で公募価格とも呼ばれます。初値がこれを上回れば、当選した投資家は売却益を得ることができます。",
+    "sourceTag": "IPO"
+  },
+  {
+    "id": 264,
+    "category": "stocks_securities",
+    "difficulty": 2,
+    "question": "IPOで新規上場した銘柄が、取引開始後に市場で一番最初に売買成立したときの株価のことで、公開価格を上回るかが注目されるものを何というでしょう？",
+    "answer": "初値",
+    "panelAnswer": "はつね",
+    "answerAliases": [],
+    "explanation": "新規上場銘柄に最初に付く市場価格です。人気が高い銘柄は買い注文が殺到し、上場初日に売買が成立せず翌営業日以降に持ち越されることもあります。",
+    "sourceTag": "IPO"
+  },
+  {
+    "id": 265,
+    "category": "stocks_securities",
+    "difficulty": 1,
+    "question": "日本の株式市場で株価の急変を防ぐために設けられた1日の制限値幅のうち、買い注文が殺到してその上限価格まで上昇した状態を何というでしょう？",
+    "answer": "ストップ高",
+    "panelAnswer": "すとっぷだか",
+    "answerAliases": [],
+    "explanation": "前日終値などの基準値段から定められた1日の値幅上限に達した状態です。売買不成立のまま大引けを迎えると比例配分が行われることもあります。",
+    "sourceTag": "株式取引"
+  },
+  {
+    "id": 266,
+    "category": "stocks_securities",
+    "difficulty": 1,
+    "question": "悪材料などを受けて売り注文が殺到し、日本の株式市場で定められた1日の制限値幅の下限価格まで株価が下落した状態を何というでしょう？",
+    "answer": "ストップ安",
+    "panelAnswer": "すとっぷやす",
+    "answerAliases": [],
+    "explanation": "基準値段から定められた1日の値幅下限に到達した状態です。売り注文ばかりで買い手が付かない場合、制限値幅が翌営業日に拡大されることもあります。",
+    "sourceTag": "株式取引"
+  },
+  {
+    "id": 267,
+    "category": "stocks_securities",
+    "difficulty": 2,
+    "question": "1987年のブラックマンデーを機に導入が進み、相場が過度に急騰・急落した際に取引を一時中断して投資家に冷静な判断を促す制度を何というでしょう？",
+    "answer": "サーキットブレーカー制度",
+    "panelAnswer": "さーきっとぶれーかー",
+    "answerAliases": [
+      "サーキットブレーカー"
+    ],
+    "explanation": "電気回路の安全遮断器に由来する名称です。日本では大阪取引所の先物・オプション取引などで、基準値から一定値幅動いた際に発動されます。",
+    "sourceTag": "市場規制"
+  },
+  {
+    "id": 268,
+    "category": "stocks_securities",
+    "difficulty": 1,
+    "question": "手持ち資金だけで行う現物取引とは異なり、証券会社に保証金を預けて現金や株式を借り、元手の最大約3.3倍の規模で売買できる取引を何というでしょう？",
+    "answer": "信用取引",
+    "panelAnswer": "しんようとりひき",
+    "answerAliases": [],
+    "explanation": "レバレッジを効かせて大きな利益を狙える一方、損失も拡大するリスクがあります。株価下落局面で利益を狙う売り建て（空売り）も可能です。",
+    "sourceTag": "株式取引"
+  },
+  {
+    "id": 269,
+    "category": "stocks_securities",
+    "difficulty": 1,
+    "question": "株価の下落局面でも利益を狙える、保有していない株式を借りて先に売却し、値下がり後に買い戻して差額を得る取引手法を何というでしょう？",
+    "answer": "空売り",
+    "panelAnswer": "からうり",
+    "answerAliases": [
+      "ショートセリング"
+    ],
+    "explanation": "「売り」から入って「買い」で決済する取引手法で、ショートとも呼ばれます。ただし予想に反して株価が急騰すると理論上損失が青天井になります。",
+    "sourceTag": "株式取引"
+  },
+  {
+    "id": 270,
+    "category": "stocks_securities",
+    "difficulty": 2,
+    "question": "信用取引において含み損の拡大などで委託保証金維持率が最低ラインを下回り、証券会社から不足分の担保を差し入れるよう求められることを何というでしょう？",
+    "answer": "追い証",
+    "panelAnswer": "おいしょう",
+    "answerAliases": [
+      "追加保証金"
+    ],
+    "explanation": "「追加保証金」の略称です。指定された期日までに不足額を入金できない場合、保有している建玉が証券会社によって強制決済されます。",
+    "sourceTag": "信用取引"
+  },
+  {
+    "id": 271,
+    "category": "stocks_securities",
+    "difficulty": 1,
+    "question": "株式の売買において、売買が成立しなくても構わない代わりに「この値段以下なら買う」「この値段以上なら売る」と希望価格を指定する注文方法を何というでしょう？",
+    "answer": "指値注文",
+    "panelAnswer": "さしねちゅうもん",
+    "answerAliases": [],
+    "explanation": "自分が希望する価格以上・以下でのみ約定するため想定外の値段で買うリスクを防げます。ただし相場がその価格に届かなければ取引は成立しません。",
+    "sourceTag": "売買注文"
+  },
+  {
+    "id": 272,
+    "category": "stocks_securities",
+    "difficulty": 1,
+    "question": "株式の売買において具体的な価格を指定せず、その時点の市場の板状況に応じて即座に取引を成立させることを優先する注文方法を何というでしょう？",
+    "answer": "成行注文",
+    "panelAnswer": "なりゆきちゅうもん",
+    "answerAliases": [],
+    "explanation": "価格指定の注文より優先して約定するため素早く売買を成立させたいときに使われます。ただし急変時には想定より不利な価格で約定するリスクがあります。",
+    "sourceTag": "売買注文"
+  },
+  {
+    "id": 273,
+    "category": "stocks_securities",
+    "difficulty": 2,
+    "question": "「指定した価格以上に上がったら買う」「指定した価格以下に下がったら売る」といったトリガー条件を付け、損切りなどに活用される注文方法を何というでしょう？",
+    "answer": "逆指値注文",
+    "panelAnswer": "ぎゃくさしねちゅうもん",
+    "answerAliases": [],
+    "explanation": "通常の指値注文とは逆の条件を設定する注文方法です。下落局面での自動的な損切り（ロスカット）や、上昇トレンドのブレイク狙いに使われます。",
+    "sourceTag": "売買注文"
+  },
+  {
+    "id": 274,
+    "category": "stocks_securities",
+    "difficulty": 1,
+    "question": "金融商品取引法で禁じられている、企業の役員や関係者などが業務上で知った未公表の重要事実をもとに、公表前に株式などを売買する違法行為を何というでしょう？",
+    "answer": "インサイダー取引",
+    "panelAnswer": "いんさいだーとりひき",
+    "answerAliases": [
+      "内部者取引"
+    ],
+    "explanation": "未公表の重要事実を知る者が有利な立場で取引すると市場の公正性が損なわれるため、刑事罰や課徴金の対象となる厳格な禁止行為です。",
+    "sourceTag": "金融法制"
+  },
+  {
+    "id": 275,
+    "category": "stocks_securities",
+    "difficulty": 3,
+    "question": "金融商品取引法で禁止されている、仮装売買や約定する意思のない大量注文の出し消しなどによって、取引の活況を装い市場価格を人為的に歪める不正行為を何というでしょう？",
+    "answer": "相場操縦",
+    "panelAnswer": "そうばそうじゅう",
+    "answerAliases": [
+      "見せ玉"
+    ],
+    "explanation": "仮装売買や馴合売買、見せ玉などにより公正な価格形成を歪める違法行為です。証券取引等監視委員会の監視対象となり刑事罰や課徴金が科されます。",
+    "sourceTag": "金融法制"
+  },
+  {
+    "id": 276,
+    "category": "stocks_securities",
+    "difficulty": 1,
+    "question": "1936年に創刊され、東洋経済新報社が毎年3月・6月・9月・12月の年4回発行している、全上場企業の業績予想や財務データを網羅した書籍を何というでしょう？",
+    "answer": "会社四季報",
+    "panelAnswer": "かいしゃしきほう",
+    "answerAliases": [
+      "四季報"
+    ],
+    "explanation": "記者による独自取材に基づく2期先の業績予想などが掲載されており、「株式投資のバイブル」として個人・機関投資家に広く読まれています。",
+    "sourceTag": "投資情報"
+  },
+  {
+    "id": 277,
+    "category": "stocks_securities",
+    "difficulty": 1,
+    "question": "国が公共事業や歳出の財源を確保するために発行し、建設や特例など使途に応じた種類を持つ、信用度が極めて高い代表的な債券を何というでしょう？",
+    "answer": "国債",
+    "panelAnswer": "こくさい",
+    "answerAliases": [],
+    "explanation": "国家が元本と利子の支払いを保証する公債です。日本の財政法では原則発行が禁じられていますが、建設国債や特例法による赤字国債が発行されています。",
+    "sourceTag": "債券"
+  },
+  {
+    "id": 278,
+    "category": "stocks_securities",
+    "difficulty": 1,
+    "question": "変動10年・固定5年・固定3年の3種類があり、1万円から購入でき年0.05%の最低金利保証が付いた一般家計向けの国の債券は何でしょう？",
+    "answer": "個人向け国債",
+    "panelAnswer": "こじんむけこくさい",
+    "answerAliases": [],
+    "explanation": "一般の個人が買いやすいよう2003年に創設された制度です。発行から1年経てば直前2回分の利子相当額を差し引いて国に中途換金できます。",
+    "sourceTag": "債券"
+  },
+  {
+    "id": 279,
+    "category": "stocks_securities",
+    "difficulty": 1,
+    "question": "銀行からの借入れとは異なり、民間企業が設備投資などの資金を市場の投資家から直接借り入れるために発行する債券を総称して何というでしょう？",
+    "answer": "社債",
+    "panelAnswer": "しゃさい",
+    "answerAliases": [],
+    "explanation": "株式会社が投資家から資金を調達する直接金融の手段です。国債に比べ発行企業の倒産リスクがあるため、通常は利回りが高めに設定されます。",
+    "sourceTag": "債券"
+  },
+  {
+    "id": 280,
+    "category": "stocks_securities",
+    "difficulty": 1,
+    "question": "都道府県や政令指定都市などの地方公共団体が、公共施設の整備やインフラ投資などの財源を調達するために発行する債券を何というでしょう？",
+    "answer": "地方債",
+    "panelAnswer": "ちほうさい",
+    "answerAliases": [],
+    "explanation": "自治体が1会計年度を超えて行う借入れとして発行する公債です。市場で広く売られる公募債のほか、住民参加型市場公募債などもあります。",
+    "sourceTag": "債券"
+  }
+]
