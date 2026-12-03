@@ -9,6 +9,7 @@
     "preview": "vite preview",
     "validate:blueprint": "node scripts/validate-blueprint.mjs",
     "validate:dataset": "node scripts/validate-and-build-dataset.mjs",
+    "docs:study": "node scripts/generate-study-docs.mjs",
     "test": "node --test tests/quiz-engine.test.mjs"
   },
   "dependencies": {

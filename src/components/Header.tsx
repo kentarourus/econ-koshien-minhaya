@@ -2,6 +2,7 @@ import {
   BarChart3,
   BookOpen,
   Download,
+  GraduationCap,
   Home,
   LogOut,
   Moon,
@@ -13,7 +14,7 @@ import {
 } from 'lucide-react';
 import type { UserAccount } from '../types/quiz';
 
-export type ActiveTab = 'home' | 'arena' | 'catalog' | 'stats';
+export type ActiveTab = 'home' | 'arena' | 'study' | 'catalog' | 'stats';
 
 interface HeaderProps {
   activeTab: ActiveTab;
@@ -74,7 +75,15 @@ export function Header({
             onClick={() => onSelectTab('arena')}
           >
             <Zap size={15} />
-            対戦・演習
+            対戦
+          </button>
+          <button
+            type="button"
+            className={`nav-tab ${activeTab === 'study' ? 'active' : ''}`}
+            onClick={() => onSelectTab('study')}
+          >
+            <GraduationCap size={15} />
+            体系学習
           </button>
           <button
             type="button"
@@ -82,7 +91,7 @@ export function Header({
             onClick={() => onSelectTab('catalog')}
           >
             <BookOpen size={15} />
-            800問図鑑
+            図鑑
           </button>
           <button
             type="button"
@@ -90,7 +99,7 @@ export function Header({
             onClick={() => onSelectTab('stats')}
           >
             <BarChart3 size={15} />
-            学習分析
+            分析
           </button>
         </nav>
 

@@ -33,6 +33,7 @@ import {
   saveState,
   updateQuestionAttempt,
 } from '../src/engine/storage.ts';
+import { STUDY_CURRICULUM } from '../src/data/studyCurriculum.ts';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const QUESTIONS_PATH = path.resolve(__dirname, '../src/data/questions.json');
@@ -280,4 +281,28 @@ test('Account registration, 4-digit PIN auth, PIN change, deletion, and per-user
   const delOk = await deleteAccount(store, acc2.id, '5678', mockStorage);
   assert.equal(delOk.result.ok, true);
   assert.equal(delOk.store.accounts.length, 1);
+});
+
+test('Study curriculum partitions all 800 terms cleanly across 10 chapters with zero missing or duplicate IDs', () => {
+  assert.equal(STUDY_CURRICULUM.length, 10);
+  const qById = new Map(questions.map((q) => [q.id, q]));
+  const seen = new Set();
+
+  for (const ch of STUDY_CURRICULUM) {
+    let count = 0;
+    assert.ok(ch.units.length >= 5, `Chapter ${ch.chapterNumber} should have >=5 units`);
+    assert.ok(ch.keyComparisons.length >= 2, `Chapter ${ch.chapterNumber} should have >=2 comparison tables`);
+    for (const unit of ch.units) {
+      for (const id of unit.questionIds) {
+        count += 1;
+        const q = qById.get(id);
+        assert.ok(q, `Unknown question id=${id} in ${unit.id}`);
+        assert.equal(q.category, ch.categoryId, `Category mismatch for id=${id}`);
+        assert.ok(!seen.has(id), `Duplicate id=${id} in curriculum`);
+        seen.add(id);
+      }
+    }
+    assert.equal(count, 80, `Chapter ${ch.chapterNumber} must cover 80 terms`);
+  }
+  assert.equal(seen.size, 800);
 });

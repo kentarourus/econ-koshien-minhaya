@@ -7,6 +7,7 @@ import { SoloSetupModal } from './components/SoloSetupModal';
 import { QuizArena } from './components/QuizArena';
 import { MatchSummary } from './components/MatchSummary';
 import { CatalogView } from './components/CatalogView';
+import { StudyGuideView } from './components/StudyGuideView';
 import { StatsView } from './components/StatsView';
 import {
   changeAccountPin,
@@ -502,6 +503,15 @@ export function App() {
               setFinishedSession(null);
               setTab('home');
             }}
+          />
+        )}
+
+        {tab === 'study' && (
+          <StudyGuideView
+            questions={QUESTIONS}
+            progressById={persisted.progressById}
+            onToggleBookmark={handleToggleBookmark}
+            onStartUnitDrill={(qs) => startMatch('solo', undefined, qs)}
           />
         )}
 
